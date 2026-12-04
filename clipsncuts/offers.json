@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T14:26:10.927Z",
+  "scraped_at": "2026-12-04T08:44:34.665Z",
   "search_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
   "offers": [
     {
@@ -251,29 +251,6 @@
       ]
     },
     {
-      "external_offer_id": "UwOp3GV",
-      "official_url": "https://offers.greatclips.com/UwOp3GV",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$2.99 Haircut",
-      "description": "Get a great haircut for $2.99 at Great Clips RK Center - Fall River at 4171 North Main Street in Fall River. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 2.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips RK Center - Fall River, Fall River, MA",
-      "eligible_cities": [
-        "Fall River"
-      ],
-      "eligible_states": [
-        "MA"
-      ],
-      "terms": "Valid at Great Clips RK Center - Fall River at 4171 North Main Street in Fall River, MA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 10, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8445/50707-002-1200x600-2.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "4234"
-      ]
-    },
-    {
       "external_offer_id": "Xn0cKhr",
       "official_url": "https://offers.greatclips.com/Xn0cKhr",
       "source": "meta_ads",
@@ -361,6 +338,29 @@
       ]
     },
     {
+      "external_offer_id": "fzD68Dy",
+      "official_url": "https://offers.greatclips.com/fzD68Dy",
+      "source": "meta_ads",
+      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
+      "title": "$10.99 Haircut",
+      "description": "Get a great haircut for $10.99 at Great Clips Crossings of Sandusky at 810 Crossings Rd in Sandusky. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 10.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Crossings of Sandusky, Sandusky, OH",
+      "eligible_cities": [
+        "Sandusky"
+      ],
+      "eligible_states": [
+        "OH"
+      ],
+      "terms": "Valid at Great Clips Crossings of Sandusky at 810 Crossings Rd in Sandusky, OH. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 12, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "2958"
+      ]
+    },
+    {
       "external_offer_id": "hSpthvg",
       "official_url": "https://offers.greatclips.com/hSpthvg",
       "source": "meta_ads",
@@ -371,29 +371,6 @@
       "terms": "Valid only at participating Phoenix & Northern/Western AZ area Great Clips salons . Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Offer expires Dec 18, 2026. All Great Clips® salons are independently owned and operated.",
       "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/22384/50707-002-1200x600-10.99.jpg",
       "discovery_confidence": "low"
-    },
-    {
-      "external_offer_id": "kib7VLH",
-      "official_url": "https://offers.greatclips.com/kib7VLH",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 at Great Clips Port Arthur at 8425 Memorial Blvd in Port Arthur. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 12.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Port Arthur, Port Arthur, TX",
-      "eligible_cities": [
-        "Port Arthur"
-      ],
-      "eligible_states": [
-        "TX"
-      ],
-      "terms": "Valid at Great Clips Port Arthur at 8425 Memorial Blvd in Port Arthur, TX. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 10, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "2856"
-      ]
     },
     {
       "external_offer_id": "lQRe8Yg",
@@ -462,6 +439,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "2922"
+      ]
+    },
+    {
+      "external_offer_id": "mJ8Q92q",
+      "official_url": "https://offers.greatclips.com/mJ8Q92q",
+      "source": "meta_ads",
+      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
+      "title": "$7.99 Haircut",
+      "description": "Get a great haircut for $7.99 at Great Clips Chandler Village Center at 3415 W Frye Rd in Chandler. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 7.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Chandler Village Center, Chandler, AZ",
+      "eligible_cities": [
+        "Chandler"
+      ],
+      "eligible_states": [
+        "AZ"
+      ],
+      "terms": "Valid at Great Clips Chandler Village Center at 3415 W Frye Rd in Chandler, AZ. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 31, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8456/50707-002-1200x600-7.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "6346"
       ]
     },
     {
@@ -1284,29 +1284,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "1537"
-      ]
-    },
-    {
-      "external_offer_id": "mJ8Q92q",
-      "official_url": "https://offers.greatclips.com/mJ8Q92q",
-      "source": "meta_ads",
-      "source_url": "https://www.weeklyadlist.com/7-99-great-clips-coupon-printable/",
-      "title": "$7.99 Haircut",
-      "description": "Get a great haircut for $7.99 at Great Clips Chandler Village Center at 3415 W Frye Rd in Chandler. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 7.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Chandler Village Center, Chandler, AZ",
-      "eligible_cities": [
-        "Chandler"
-      ],
-      "eligible_states": [
-        "AZ"
-      ],
-      "terms": "Valid at Great Clips Chandler Village Center at 3415 W Frye Rd in Chandler, AZ. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 31, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8456/50707-002-1200x600-7.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "6346"
       ]
     },
     {
@@ -2923,29 +2900,6 @@
       "discovery_confidence": "low"
     },
     {
-      "external_offer_id": "CugJuJz",
-      "official_url": "https://offers.greatclips.com/CugJuJz",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Cross Point at 5737 S Harrison Blvd in South Ogden. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Cross Point, South Ogden, UT",
-      "eligible_cities": [
-        "South Ogden"
-      ],
-      "eligible_states": [
-        "UT"
-      ],
-      "terms": "Valid at Great Clips Cross Point at 5737 S Harrison Blvd in South Ogden, UT. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 3, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1921"
-      ]
-    },
-    {
       "external_offer_id": "D17XSpp",
       "official_url": "https://offers.greatclips.com/D17XSpp",
       "source": "meta_ads",
@@ -3308,24 +3262,6 @@
       ]
     },
     {
-      "external_offer_id": "GJAeeXR",
-      "official_url": "https://offers.greatclips.com/GJAeeXR",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$19.99 Haircut",
-      "description": "Get a great haircut for $19.99 at Great Clips Crowfoot Square at 814 Crowfoot Cresent NW in Calgary. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 19.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Crowfoot Square, Calgary",
-      "eligible_cities": [
-        "Calgary"
-      ],
-      "eligible_states": [],
-      "terms": "Valid at Great Clips Crowfoot Square at 814 Crowfoot Cresent NW in Calgary, AB. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 10, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8482/50707-002-1200x600-19.99.jpg",
-      "discovery_confidence": "medium"
-    },
-    {
       "external_offer_id": "GlbMJIk",
       "official_url": "https://offers.greatclips.com/GlbMJIk",
       "source": "meta_ads",
@@ -3668,29 +3604,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "2756"
-      ]
-    },
-    {
-      "external_offer_id": "J460pTs",
-      "official_url": "https://offers.greatclips.com/J460pTs",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Foxglove at 1286 N Hwy 89 in Farmington. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Foxglove, Farmington, UT",
-      "eligible_cities": [
-        "Farmington"
-      ],
-      "eligible_states": [
-        "UT"
-      ],
-      "terms": "Valid at Great Clips Foxglove at 1286 N Hwy 89 in Farmington, UT. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 3, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1919"
       ]
     },
     {
@@ -4420,29 +4333,6 @@
       ]
     },
     {
-      "external_offer_id": "Od5h2tT",
-      "official_url": "https://offers.greatclips.com/Od5h2tT",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Marketplace Drive at 310 N Marketplace Dr in Centerville. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Marketplace Drive, Centerville, UT",
-      "eligible_cities": [
-        "Centerville"
-      ],
-      "eligible_states": [
-        "UT"
-      ],
-      "terms": "Valid at Great Clips Marketplace Drive at 310 N Marketplace Dr in Centerville, UT. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 3, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1938"
-      ]
-    },
-    {
       "external_offer_id": "Ot9Sggj",
       "official_url": "https://offers.greatclips.com/Ot9Sggj",
       "source": "meta_ads",
@@ -5082,29 +4972,6 @@
       ]
     },
     {
-      "external_offer_id": "TI18EHe",
-      "official_url": "https://offers.greatclips.com/TI18EHe",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Country Hills at 4281 Harrison Blvd in South Ogden. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Country Hills, South Ogden, UT",
-      "eligible_cities": [
-        "South Ogden"
-      ],
-      "eligible_states": [
-        "UT"
-      ],
-      "terms": "Valid at Great Clips Country Hills at 4281 Harrison Blvd in South Ogden, UT. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 3, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "3693"
-      ]
-    },
-    {
       "external_offer_id": "TbKGYvF",
       "official_url": "https://offers.greatclips.com/TbKGYvF",
       "source": "meta_ads",
@@ -5402,6 +5269,29 @@
       ]
     },
     {
+      "external_offer_id": "UwOp3GV",
+      "official_url": "https://offers.greatclips.com/UwOp3GV",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$2.99 Haircut",
+      "description": "Get a great haircut for $2.99 at Great Clips RK Center - Fall River at 4171 North Main Street in Fall River. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 2.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips RK Center - Fall River, Fall River, MA",
+      "eligible_cities": [
+        "Fall River"
+      ],
+      "eligible_states": [
+        "MA"
+      ],
+      "terms": "Valid at Great Clips RK Center - Fall River at 4171 North Main Street in Fall River, MA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 10, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8445/50707-002-1200x600-2.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "4234"
+      ]
+    },
+    {
       "external_offer_id": "VJ6ySFX",
       "official_url": "https://offers.greatclips.com/VJ6ySFX",
       "source": "meta_ads",
@@ -5445,29 +5335,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "8707"
-      ]
-    },
-    {
-      "external_offer_id": "W0rGf4Y",
-      "official_url": "https://offers.greatclips.com/W0rGf4Y",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Tassajara Crossing at 3478 Camino Tassajara Rd in Danville. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Tassajara Crossing, Danville, CA",
-      "eligible_cities": [
-        "Danville"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Tassajara Crossing at 3478 Camino Tassajara Rd in Danville, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 3, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "2681"
       ]
     },
     {
@@ -6087,29 +5954,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "2334"
-      ]
-    },
-    {
-      "external_offer_id": "aPwT5AU",
-      "official_url": "https://offers.greatclips.com/aPwT5AU",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$9.99 Haircut",
-      "description": "Get a great haircut for $9.99 at Great Clips The Orchards at 834 E 800 N in Orem. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 9.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips The Orchards, Orem, UT",
-      "eligible_cities": [
-        "Orem"
-      ],
-      "eligible_states": [
-        "UT"
-      ],
-      "terms": "Valid at Great Clips The Orchards at 834 E 800 N in Orem, UT. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 3, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1934"
       ]
     },
     {
@@ -6774,29 +6618,6 @@
       ]
     },
     {
-      "external_offer_id": "fL9nHzT",
-      "official_url": "https://offers.greatclips.com/fL9nHzT",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$9.99 Haircut",
-      "description": "Get a great haircut for $9.99 at Great Clips Northgate Village at 1156 W 800 N in Orem. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 9.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Northgate Village, Orem, UT",
-      "eligible_cities": [
-        "Orem"
-      ],
-      "eligible_states": [
-        "UT"
-      ],
-      "terms": "Valid at Great Clips Northgate Village at 1156 W 800 N in Orem, UT. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 3, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "9198"
-      ]
-    },
-    {
       "external_offer_id": "fW7aQRT",
       "official_url": "https://offers.greatclips.com/fW7aQRT",
       "source": "meta_ads",
@@ -6838,29 +6659,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "9641"
-      ]
-    },
-    {
-      "external_offer_id": "fzD68Dy",
-      "official_url": "https://offers.greatclips.com/fzD68Dy",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Crossings of Sandusky at 810 Crossings Rd in Sandusky. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Crossings of Sandusky, Sandusky, OH",
-      "eligible_cities": [
-        "Sandusky"
-      ],
-      "eligible_states": [
-        "OH"
-      ],
-      "terms": "Valid at Great Clips Crossings of Sandusky at 810 Crossings Rd in Sandusky, OH. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 12, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "2958"
       ]
     },
     {
@@ -7566,29 +7364,6 @@
       ]
     },
     {
-      "external_offer_id": "jlCukDh",
-      "official_url": "https://offers.greatclips.com/jlCukDh",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Gateway Crossing at 302 S 500 W in Bountiful. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Gateway Crossing, Bountiful, UT",
-      "eligible_cities": [
-        "Bountiful"
-      ],
-      "eligible_states": [
-        "UT"
-      ],
-      "terms": "Valid at Great Clips Gateway Crossing at 302 S 500 W in Bountiful, UT. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 3, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1901"
-      ]
-    },
-    {
       "external_offer_id": "juLfas2",
       "official_url": "https://offers.greatclips.com/juLfas2",
       "source": "meta_ads",
@@ -7696,6 +7471,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "8504"
+      ]
+    },
+    {
+      "external_offer_id": "kib7VLH",
+      "official_url": "https://offers.greatclips.com/kib7VLH",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$12.99 Haircut",
+      "description": "Get a great haircut for $12.99 at Great Clips Port Arthur at 8425 Memorial Blvd in Port Arthur. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 12.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Port Arthur, Port Arthur, TX",
+      "eligible_cities": [
+        "Port Arthur"
+      ],
+      "eligible_states": [
+        "TX"
+      ],
+      "terms": "Valid at Great Clips Port Arthur at 8425 Memorial Blvd in Port Arthur, TX. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 10, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "2856"
       ]
     },
     {
@@ -8136,29 +7934,6 @@
       ]
     },
     {
-      "external_offer_id": "pTdu3w5",
-      "official_url": "https://offers.greatclips.com/pTdu3w5",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Wyndom Square at 1330 E Hwy 193 in Layton. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Wyndom Square, Layton, UT",
-      "eligible_cities": [
-        "Layton"
-      ],
-      "eligible_states": [
-        "UT"
-      ],
-      "terms": "Valid at Great Clips Wyndom Square at 1330 E Hwy 193 in Layton, UT. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 3, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "9605"
-      ]
-    },
-    {
       "external_offer_id": "pouqLuG",
       "official_url": "https://offers.greatclips.com/pouqLuG",
       "source": "meta_ads",
@@ -8499,29 +8274,6 @@
       ]
     },
     {
-      "external_offer_id": "rjLeLps",
-      "official_url": "https://offers.greatclips.com/rjLeLps",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$9.99 Haircut",
-      "description": "Get a great haircut for $9.99 at Great Clips Mill Creek Plaza at 863 E 4500 S in Salt Lake City. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 9.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Mill Creek Plaza, Salt Lake City, UT",
-      "eligible_cities": [
-        "Salt Lake City"
-      ],
-      "eligible_states": [
-        "UT"
-      ],
-      "terms": "Valid at Great Clips Mill Creek Plaza at 863 E 4500 S in Salt Lake City, UT. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 3, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1913"
-      ]
-    },
-    {
       "external_offer_id": "rqGgp0Z",
       "official_url": "https://offers.greatclips.com/rqGgp0Z",
       "source": "meta_ads",
@@ -8680,29 +8432,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "9331"
-      ]
-    },
-    {
-      "external_offer_id": "sbYaVlj",
-      "official_url": "https://offers.greatclips.com/sbYaVlj",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Woods Cross Shopping Center at 618 W 2600 S in Woods Cross. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Woods Cross Shopping Center, Woods Cross, UT",
-      "eligible_cities": [
-        "Woods Cross"
-      ],
-      "eligible_states": [
-        "UT"
-      ],
-      "terms": "Valid at Great Clips Woods Cross Shopping Center at 618 W 2600 S in Woods Cross, UT. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 3, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "0596"
       ]
     },
     {
@@ -9060,24 +8789,6 @@
       "eligible_salon_ids": [
         "4139"
       ]
-    },
-    {
-      "external_offer_id": "uVrmXF6",
-      "official_url": "https://offers.greatclips.com/uVrmXF6",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$15.99 Haircut",
-      "description": "Get a great haircut for $15.99 at Great Clips Homestead Square at 175 Fletcher's Creek Blvd in Brampton. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 15.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Homestead Square, Brampton",
-      "eligible_cities": [
-        "Brampton"
-      ],
-      "eligible_states": [],
-      "terms": "Valid at Great Clips Homestead Square at 175 Fletcher's Creek Blvd in Brampton, ON. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 3, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
-      "discovery_confidence": "medium"
     },
     {
       "external_offer_id": "v7tKO00",
@@ -9890,6 +9601,24 @@
       "eligible_salon_ids": [
         "3496"
       ]
+    },
+    {
+      "external_offer_id": "GJAeeXR",
+      "official_url": "https://offers.greatclips.com/GJAeeXR",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/GJAeeXR",
+      "title": "$19.99 Haircut",
+      "description": "Get a great haircut for $19.99 at Great Clips Crowfoot Square at 814 Crowfoot Cresent NW in Calgary. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 19.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Crowfoot Square, Calgary",
+      "eligible_cities": [
+        "Calgary"
+      ],
+      "eligible_states": [],
+      "terms": "Valid at Great Clips Crowfoot Square at 814 Crowfoot Cresent NW in Calgary, AB. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 10, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8482/50707-002-1200x600-19.99.jpg",
+      "discovery_confidence": "medium"
     }
   ]
 }
