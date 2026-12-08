@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-07T18:27:09.810Z",
+  "scraped_at": "2026-12-08T06:24:59.256Z",
   "search_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
   "offers": [
     {
@@ -302,26 +302,26 @@
       ]
     },
     {
-      "external_offer_id": "Q4nXkqq",
-      "official_url": "https://offers.greatclips.com/Q4nXkqq",
+      "external_offer_id": "Q8Jexrk",
+      "official_url": "https://offers.greatclips.com/Q8Jexrk",
       "source": "meta_ads",
       "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$9.99 Haircut",
-      "description": "Get a great haircut for $9.99 at Great Clips Kroger Plaza at 2670 Wabash Ave in Terre Haute. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 9.99,
+      "title": "$10.99 Haircut",
+      "description": "Get a great haircut for $10.99 at Great Clips Silver Lake Village at 18040 Silver Pkwy in Fenton. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 10.99,
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Kroger Plaza, Terre Haute, IN",
+      "geographic_description": "Great Clips Silver Lake Village, Fenton, MI",
       "eligible_cities": [
-        "Terre Haute"
+        "Fenton"
       ],
       "eligible_states": [
-        "IN"
+        "MI"
       ],
-      "terms": "Valid at Great Clips Kroger Plaza at 2670 Wabash Ave in Terre Haute, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "terms": "Valid at Great Clips Silver Lake Village at 18040 Silver Pkwy in Fenton, MI. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 18, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
-        "7758"
+        "8676"
       ]
     },
     {
@@ -422,29 +422,6 @@
       "terms": "Valid only at participating Phoenix & Northern/Western AZ area Great Clips salons . Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Offer expires Dec 18, 2026. All Great Clips® salons are independently owned and operated.",
       "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/22384/50707-002-1200x600-10.99.jpg",
       "discovery_confidence": "low"
-    },
-    {
-      "external_offer_id": "hiMXTaK",
-      "official_url": "https://offers.greatclips.com/hiMXTaK",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$9.99 Haircut",
-      "description": "Get a great haircut for $9.99 at Great Clips Washington Plaza at 1735 S State Road 57 in Washington. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 9.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Washington Plaza, Washington, IN",
-      "eligible_cities": [
-        "Washington"
-      ],
-      "eligible_states": [
-        "IN"
-      ],
-      "terms": "Valid at Great Clips Washington Plaza at 1735 S State Road 57 in Washington, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "4226"
-      ]
     },
     {
       "external_offer_id": "lQRe8Yg",
@@ -4357,29 +4334,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "5851"
-      ]
-    },
-    {
-      "external_offer_id": "Q8Jexrk",
-      "official_url": "https://offers.greatclips.com/Q8Jexrk",
-      "source": "meta_ads",
-      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Silver Lake Village at 18040 Silver Pkwy in Fenton. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Silver Lake Village, Fenton, MI",
-      "eligible_cities": [
-        "Fenton"
-      ],
-      "eligible_states": [
-        "MI"
-      ],
-      "terms": "Valid at Great Clips Silver Lake Village at 18040 Silver Pkwy in Fenton, MI. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 18, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "8676"
       ]
     },
     {
@@ -9697,6 +9651,52 @@
       "terms": "Valid at Great Clips South Trail Crossing at 211-4307 130th Ave SE in Calgary, AB. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 10, 2026. All Great Clips® salons are independently owned and operated.",
       "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8482/50707-002-1200x600-19.99.jpg",
       "discovery_confidence": "low"
+    },
+    {
+      "external_offer_id": "Q4nXkqq",
+      "official_url": "https://offers.greatclips.com/Q4nXkqq",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/Q4nXkqq",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Kroger Plaza at 2670 Wabash Ave in Terre Haute. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Kroger Plaza, Terre Haute, IN",
+      "eligible_cities": [
+        "Terre Haute"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips Kroger Plaza at 2670 Wabash Ave in Terre Haute, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "7758"
+      ]
+    },
+    {
+      "external_offer_id": "hiMXTaK",
+      "official_url": "https://offers.greatclips.com/hiMXTaK",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/hiMXTaK",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Washington Plaza at 1735 S State Road 57 in Washington. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Washington Plaza, Washington, IN",
+      "eligible_cities": [
+        "Washington"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips Washington Plaza at 1735 S State Road 57 in Washington, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "4226"
+      ]
     },
     {
       "external_offer_id": "lvk147J",
