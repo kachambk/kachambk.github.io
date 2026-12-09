@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T08:34:48.397Z",
+  "scraped_at": "2026-12-09T22:04:35.330Z",
   "search_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
   "offers": [
     {
@@ -1080,6 +1080,29 @@
       ]
     },
     {
+      "external_offer_id": "08QXhuP",
+      "official_url": "https://offers.greatclips.com/08QXhuP",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$14.99 Haircut",
+      "description": "Get a great haircut for $14.99 at Great Clips Hillsboro Fred Meyer at 6577 SE Tualatin Valley Hwy in Hillsboro. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 14.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Hillsboro Fred Meyer, Hillsboro, OR",
+      "eligible_cities": [
+        "Hillsboro"
+      ],
+      "eligible_states": [
+        "OR"
+      ],
+      "terms": "Valid at Great Clips Hillsboro Fred Meyer at 6577 SE Tualatin Valley Hwy in Hillsboro, OR. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "1834"
+      ]
+    },
+    {
       "external_offer_id": "09lmhWg",
       "official_url": "https://offers.greatclips.com/09lmhWg",
       "source": "meta_ads",
@@ -1376,6 +1399,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "8609"
+      ]
+    },
+    {
+      "external_offer_id": "2k7L0Bp",
+      "official_url": "https://offers.greatclips.com/2k7L0Bp",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$11.99 Haircut",
+      "description": "Get a great haircut for $11.99 at Great Clips W League City Pkwy at Hobbs at 1940 W League City Pkwy in League City. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 11.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips W League City Pkwy at Hobbs, League City, TX",
+      "eligible_cities": [
+        "League City"
+      ],
+      "eligible_states": [
+        "TX"
+      ],
+      "terms": "Valid at Great Clips W League City Pkwy at Hobbs at 1940 W League City Pkwy in League City, TX. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 18, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8464/50707-002-1200x600-11.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "7128"
       ]
     },
     {
@@ -1790,6 +1836,29 @@
       ]
     },
     {
+      "external_offer_id": "5fQRNqJ",
+      "official_url": "https://offers.greatclips.com/5fQRNqJ",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$14.99 Haircut",
+      "description": "Get a great haircut for $14.99 at Great Clips Hillsboro Promenade at 7462 E Main Street in Hillsboro. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 14.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Hillsboro Promenade, Hillsboro, OR",
+      "eligible_cities": [
+        "Hillsboro"
+      ],
+      "eligible_states": [
+        "OR"
+      ],
+      "terms": "Valid at Great Clips Hillsboro Promenade at 7462 E Main Street in Hillsboro, OR. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "1838"
+      ]
+    },
+    {
       "external_offer_id": "63df9d1",
       "official_url": "https://offers.greatclips.com/63df9d1",
       "source": "meta_ads",
@@ -1898,6 +1967,28 @@
       "terms": "Valid at Great Clips West 85th at 8561 8A Ave SW in Calgary, AB. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 10, 2026. All Great Clips® salons are independently owned and operated.",
       "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8482/50707-002-1200x600-19.99.jpg",
       "discovery_confidence": "medium"
+    },
+    {
+      "external_offer_id": "7bOIvCR",
+      "official_url": "https://offers.greatclips.com/7bOIvCR",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$6.00 Off Haircut",
+      "description": "Get a great haircut for $6.00 off at Great Clips Weatherford Commons at 1968 S Main St in Weatherford. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Weatherford Commons, Weatherford, TX",
+      "eligible_cities": [
+        "Weatherford"
+      ],
+      "eligible_states": [
+        "TX"
+      ],
+      "terms": "Valid at Great Clips Weatherford Commons at 1968 S Main St in Weatherford, TX. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8434/50707-002-1200x600-US-Sparkfly-6off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "4978"
+      ]
     },
     {
       "external_offer_id": "7m9kc7v",
@@ -2191,6 +2282,28 @@
       ]
     },
     {
+      "external_offer_id": "AZTheww",
+      "official_url": "https://offers.greatclips.com/AZTheww",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips Mission Commons at 7689 W 88th Ave in Westminster. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Mission Commons, Westminster, CO",
+      "eligible_cities": [
+        "Westminster"
+      ],
+      "eligible_states": [
+        "CO"
+      ],
+      "terms": "Valid at Great Clips Mission Commons at 7689 W 88th Ave in Westminster, CO. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "0404"
+      ]
+    },
+    {
       "external_offer_id": "AuG4lGt",
       "official_url": "https://offers.greatclips.com/AuG4lGt",
       "source": "meta_ads",
@@ -2321,6 +2434,28 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "0153"
+      ]
+    },
+    {
+      "external_offer_id": "CBJSyj4",
+      "official_url": "https://offers.greatclips.com/CBJSyj4",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips Safeway Town Center at 9249 S Broadway in Highlands Ranch. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Safeway Town Center, Highlands Ranch, CO",
+      "eligible_cities": [
+        "Highlands Ranch"
+      ],
+      "eligible_states": [
+        "CO"
+      ],
+      "terms": "Valid at Great Clips Safeway Town Center at 9249 S Broadway in Highlands Ranch, CO. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "0476"
       ]
     },
     {
@@ -2680,6 +2815,29 @@
       ]
     },
     {
+      "external_offer_id": "Fq1LzY9",
+      "official_url": "https://offers.greatclips.com/Fq1LzY9",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$11.99 Haircut",
+      "description": "Get a great haircut for $11.99 at Great Clips Sterling Ridge at 6700 Woodlands Pkwy in The Woodlands. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 11.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Sterling Ridge, The Woodlands, TX",
+      "eligible_cities": [
+        "The Woodlands"
+      ],
+      "eligible_states": [
+        "TX"
+      ],
+      "terms": "Valid at Great Clips Sterling Ridge at 6700 Woodlands Pkwy in The Woodlands, TX. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 18, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8464/50707-002-1200x600-11.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "3710"
+      ]
+    },
+    {
       "external_offer_id": "FsFa05x",
       "official_url": "https://offers.greatclips.com/FsFa05x",
       "source": "meta_ads",
@@ -2996,6 +3154,17 @@
       ]
     },
     {
+      "external_offer_id": "H2OnNoI",
+      "official_url": "https://offers.greatclips.com/H2OnNoI",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips Brentwood at 4431-D Balfour Rd in Brentwood. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "terms": "Valid at Great Clips Brentwood at 4431-D Balfour Rd in Brentwood, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
+      "discovery_confidence": "low"
+    },
+    {
       "external_offer_id": "HDn1B9Q",
       "official_url": "https://offers.greatclips.com/HDn1B9Q",
       "source": "meta_ads",
@@ -3108,6 +3277,28 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "3183"
+      ]
+    },
+    {
+      "external_offer_id": "HRbFhJt",
+      "official_url": "https://offers.greatclips.com/HRbFhJt",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips Park West Place at 10734 Trinity Parkway in Stockton. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Park West Place, Stockton, CA",
+      "eligible_cities": [
+        "Stockton"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips Park West Place at 10734 Trinity Parkway in Stockton, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "2785"
       ]
     },
     {
@@ -3246,6 +3437,28 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "2756"
+      ]
+    },
+    {
+      "external_offer_id": "JLJYXmq",
+      "official_url": "https://offers.greatclips.com/JLJYXmq",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$6.00 Off Haircut",
+      "description": "Get a great haircut for $6.00 off at Great Clips Valley View Central at 13260 Josey Lane in Farmers Branch. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Valley View Central, Farmers Branch, TX",
+      "eligible_cities": [
+        "Farmers Branch"
+      ],
+      "eligible_states": [
+        "TX"
+      ],
+      "terms": "Valid at Great Clips Valley View Central at 13260 Josey Lane in Farmers Branch, TX. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8434/50707-002-1200x600-US-Sparkfly-6off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "3165"
       ]
     },
     {
@@ -3720,6 +3933,28 @@
       "terms": "Valid only at participating Great Clips salons. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Code must be used within 4 weeks of initial code generation. All Great Clips® salons are independently owned and operated.",
       "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/15961/50707-002-1200x600-US-Sparkfly-1off-10off5.jpg",
       "discovery_confidence": "medium"
+    },
+    {
+      "external_offer_id": "MlbVb9J",
+      "official_url": "https://offers.greatclips.com/MlbVb9J",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips Hilltop Village 2 at 4243 E 136th Ave in Thornton. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Hilltop Village 2, Thornton, CO",
+      "eligible_cities": [
+        "Thornton"
+      ],
+      "eligible_states": [
+        "CO"
+      ],
+      "terms": "Valid at Great Clips Hilltop Village 2 at 4243 E 136th Ave in Thornton, CO. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "1338"
+      ]
     },
     {
       "external_offer_id": "MsJAUZJ",
@@ -4205,6 +4440,28 @@
       ]
     },
     {
+      "external_offer_id": "RZLwgbE",
+      "official_url": "https://offers.greatclips.com/RZLwgbE",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips Highland's Walk at 4004 Red Cedar Dr in Highlands Ranch. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Highland's Walk, Highlands Ranch, CO",
+      "eligible_cities": [
+        "Highlands Ranch"
+      ],
+      "eligible_states": [
+        "CO"
+      ],
+      "terms": "Valid at Great Clips Highland's Walk at 4004 Red Cedar Dr in Highlands Ranch, CO. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "1336"
+      ]
+    },
+    {
       "external_offer_id": "RnXOuBe",
       "official_url": "https://offers.greatclips.com/RnXOuBe",
       "source": "meta_ads",
@@ -4325,21 +4582,43 @@
       "source": "meta_ads",
       "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
       "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Clemson Bi Lo Center at 501 Old Greenville Hwy in Clemson. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "description": "Get a great haircut for $10.99 at Great Clips Clemson Harris Teeter at 501 Old Greenville Hwy in Clemson. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
       "price": 10.99,
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Clemson Bi Lo Center, Clemson, SC",
+      "geographic_description": "Great Clips Clemson Harris Teeter, Clemson, SC",
       "eligible_cities": [
         "Clemson"
       ],
       "eligible_states": [
         "SC"
       ],
-      "terms": "Valid at Great Clips Clemson Bi Lo Center at 501 Old Greenville Hwy in Clemson, SC. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 9, 2026. All Great Clips® salons are independently owned and operated.",
+      "terms": "Valid at Great Clips Clemson Harris Teeter at 501 Old Greenville Hwy in Clemson, SC. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 9, 2026. All Great Clips® salons are independently owned and operated.",
       "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "7009"
+      ]
+    },
+    {
+      "external_offer_id": "S60VGAx",
+      "official_url": "https://offers.greatclips.com/S60VGAx",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips The Village at Vacaville at 152 Browns Valley Pkwy in Vacaville. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips The Village at Vacaville, Vacaville, CA",
+      "eligible_cities": [
+        "Vacaville"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips The Village at Vacaville at 152 Browns Valley Pkwy in Vacaville, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "3451"
       ]
     },
     {
@@ -4908,6 +5187,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "3876"
+      ]
+    },
+    {
+      "external_offer_id": "WZhnGh9",
+      "official_url": "https://offers.greatclips.com/WZhnGh9",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$14.99 Haircut",
+      "description": "Get a great haircut for $14.99 at Great Clips Sunset Esplanade at 2471 SE Tualatin Valley Hwy in Hillsboro. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 14.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Sunset Esplanade, Hillsboro, OR",
+      "eligible_cities": [
+        "Hillsboro"
+      ],
+      "eligible_states": [
+        "OR"
+      ],
+      "terms": "Valid at Great Clips Sunset Esplanade at 2471 SE Tualatin Valley Hwy in Hillsboro, OR. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "1873"
       ]
     },
     {
@@ -6751,6 +7053,28 @@
       ]
     },
     {
+      "external_offer_id": "kRmrJ68",
+      "official_url": "https://offers.greatclips.com/kRmrJ68",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips Wildcat Reserve at 2201 W Wildcat Reserve Pkwy in Highlands Ranch. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Wildcat Reserve, Highlands Ranch, CO",
+      "eligible_cities": [
+        "Highlands Ranch"
+      ],
+      "eligible_states": [
+        "CO"
+      ],
+      "terms": "Valid at Great Clips Wildcat Reserve at 2201 W Wildcat Reserve Pkwy in Highlands Ranch, CO. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "0493"
+      ]
+    },
+    {
       "external_offer_id": "kaw0a9g",
       "official_url": "https://offers.greatclips.com/kaw0a9g",
       "source": "meta_ads",
@@ -6863,6 +7187,28 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "9093"
+      ]
+    },
+    {
+      "external_offer_id": "lc6G2E5",
+      "official_url": "https://offers.greatclips.com/lc6G2E5",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips Galt Village Center at 10444 Twin Cities Rd in Galt. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Galt Village Center, Galt, CA",
+      "eligible_cities": [
+        "Galt"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips Galt Village Center at 10444 Twin Cities Rd in Galt, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "3459"
       ]
     },
     {
@@ -7207,6 +7553,28 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "8756"
+      ]
+    },
+    {
+      "external_offer_id": "nQuc9cj",
+      "official_url": "https://offers.greatclips.com/nQuc9cj",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$10.00 Off Haircut",
+      "description": "Get a great haircut for $10.00 off at Great Clips Caldwell Shops on the Boulevard at 5205 Cleveland Blvd in Caldwell. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Caldwell Shops on the Boulevard, Caldwell, ID",
+      "eligible_cities": [
+        "Caldwell"
+      ],
+      "eligible_states": [
+        "ID"
+      ],
+      "terms": "Valid at Great Clips Caldwell Shops on the Boulevard at 5205 Cleveland Blvd in Caldwell, ID. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8438/50707-002-1200x600-US-Sparkfly-10off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "3080"
       ]
     },
     {
@@ -7756,6 +8124,28 @@
       ]
     },
     {
+      "external_offer_id": "rSgJrD1",
+      "official_url": "https://offers.greatclips.com/rSgJrD1",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips Whisper Village at 9075 Howell St in Arvada. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Whisper Village, Arvada, CO",
+      "eligible_cities": [
+        "Arvada"
+      ],
+      "eligible_states": [
+        "CO"
+      ],
+      "terms": "Valid at Great Clips Whisper Village at 9075 Howell St in Arvada, CO. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "4543"
+      ]
+    },
+    {
       "external_offer_id": "rqGgp0Z",
       "official_url": "https://offers.greatclips.com/rqGgp0Z",
       "source": "meta_ads",
@@ -7986,6 +8376,28 @@
       ]
     },
     {
+      "external_offer_id": "tAVrJ4d",
+      "official_url": "https://offers.greatclips.com/tAVrJ4d",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips Broomfield Marketplace at 1100 US-287 in Broomfield. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Broomfield Marketplace, Broomfield, CO",
+      "eligible_cities": [
+        "Broomfield"
+      ],
+      "eligible_states": [
+        "CO"
+      ],
+      "terms": "Valid at Great Clips Broomfield Marketplace at 1100 US-287 in Broomfield, CO. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "4262"
+      ]
+    },
+    {
       "external_offer_id": "tCn0kkN",
       "official_url": "https://offers.greatclips.com/tCn0kkN",
       "source": "meta_ads",
@@ -8156,6 +8568,28 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "4200"
+      ]
+    },
+    {
+      "external_offer_id": "ucMgmGi",
+      "official_url": "https://offers.greatclips.com/ucMgmGi",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips Regency Park at 601 Elmira Rd in Vacaville. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Regency Park, Vacaville, CA",
+      "eligible_cities": [
+        "Vacaville"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips Regency Park at 601 Elmira Rd in Vacaville, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "3408"
       ]
     },
     {
@@ -8756,6 +9190,28 @@
       ]
     },
     {
+      "external_offer_id": "yPrMRYb",
+      "official_url": "https://offers.greatclips.com/yPrMRYb",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips Broomfield Corners at 4530 W 121st Ave in Broomfield. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Broomfield Corners, Broomfield, CO",
+      "eligible_cities": [
+        "Broomfield"
+      ],
+      "eligible_states": [
+        "CO"
+      ],
+      "terms": "Valid at Great Clips Broomfield Corners at 4530 W 121st Ave in Broomfield, CO. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "9480"
+      ]
+    },
+    {
       "external_offer_id": "yi5y340",
       "official_url": "https://offers.greatclips.com/yi5y340",
       "source": "meta_ads",
@@ -8906,25 +9362,25 @@
       "discovery_confidence": "low"
     },
     {
-      "external_offer_id": "nQuc9cj",
-      "official_url": "https://offers.greatclips.com/nQuc9cj",
+      "external_offer_id": "bpU1RaF",
+      "official_url": "https://offers.greatclips.com/bpU1RaF",
       "source": "meta_ads",
       "source_url": "https://coupons-2save.com/greatclips/$5off",
-      "title": "$10.00 Off Haircut",
-      "description": "Get a great haircut for $10.00 off at Great Clips Caldwell Shops on the Boulevard at 5205 Cleveland Blvd in Caldwell. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "title": "$7.00 Off Haircut",
+      "description": "Get a great haircut for $7.00 off at Great Clips Green Valley Crossing at 5055 Business Center Dr, Ste 109 in Fairfield. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Caldwell Shops on the Boulevard, Caldwell, ID",
+      "geographic_description": "Great Clips Green Valley Crossing, Fairfield, CA",
       "eligible_cities": [
-        "Caldwell"
+        "Fairfield"
       ],
       "eligible_states": [
-        "ID"
+        "CA"
       ],
-      "terms": "Valid at Great Clips Caldwell Shops on the Boulevard at 5205 Cleveland Blvd in Caldwell, ID. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8438/50707-002-1200x600-US-Sparkfly-10off.jpg",
+      "terms": "Valid at Great Clips Green Valley Crossing at 5055 Business Center Dr, Ste 109 in Fairfield, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 6, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8436/50707-002-1200x600-US-Sparkfly-7off.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
-        "3080"
+        "3448"
       ]
     }
   ]
