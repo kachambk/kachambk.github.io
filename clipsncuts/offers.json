@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-10T11:12:02.594Z",
+  "scraped_at": "2026-12-11T00:42:22.207Z",
   "search_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
   "offers": [
     {
@@ -1402,6 +1402,52 @@
       ]
     },
     {
+      "external_offer_id": "2kQQLAC",
+      "official_url": "https://offers.greatclips.com/2kQQLAC",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Shoppes of Avon at 8113 E US Highway 36 in Avon. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Shoppes of Avon, Avon, IN",
+      "eligible_cities": [
+        "Avon"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips Shoppes of Avon at 8113 E US Highway 36 in Avon, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "1249"
+      ]
+    },
+    {
+      "external_offer_id": "34jGnQg",
+      "official_url": "https://offers.greatclips.com/34jGnQg",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Northwood Plaza at 1712 Northwood Plz in Franklin. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Northwood Plaza, Franklin, IN",
+      "eligible_cities": [
+        "Franklin"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips Northwood Plaza at 1712 Northwood Plz in Franklin, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "1222"
+      ]
+    },
+    {
       "external_offer_id": "3BLcHwn",
       "official_url": "https://offers.greatclips.com/3BLcHwn",
       "source": "meta_ads",
@@ -1422,6 +1468,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "3606"
+      ]
+    },
+    {
+      "external_offer_id": "3RznwXj",
+      "official_url": "https://offers.greatclips.com/3RznwXj",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips South Keystone at 3643 S Keystone Ave in Indianapolis. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips South Keystone, Indianapolis, IN",
+      "eligible_cities": [
+        "Indianapolis"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips South Keystone at 3643 S Keystone Ave in Indianapolis, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "1235"
       ]
     },
     {
@@ -2120,6 +2189,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "0596"
+      ]
+    },
+    {
+      "external_offer_id": "9wmY9fJ",
+      "official_url": "https://offers.greatclips.com/9wmY9fJ",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Thompson Marketplace at 5370 E Thompson Rd in Indianapolis. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Thompson Marketplace, Indianapolis, IN",
+      "eligible_cities": [
+        "Indianapolis"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips Thompson Marketplace at 5370 E Thompson Rd in Indianapolis, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "2881"
       ]
     },
     {
@@ -3417,6 +3509,29 @@
       ]
     },
     {
+      "external_offer_id": "J4NiUYd",
+      "official_url": "https://offers.greatclips.com/J4NiUYd",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Plainfield Meijer at 400 N Dan Jones Rd in Plainfield. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Plainfield Meijer, Plainfield, IN",
+      "eligible_cities": [
+        "Plainfield"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips Plainfield Meijer at 400 N Dan Jones Rd in Plainfield, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "2572"
+      ]
+    },
+    {
       "external_offer_id": "JLJYXmq",
       "official_url": "https://offers.greatclips.com/JLJYXmq",
       "source": "meta_ads",
@@ -3852,6 +3967,29 @@
       ]
     },
     {
+      "external_offer_id": "Libv5Ed",
+      "official_url": "https://offers.greatclips.com/Libv5Ed",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Southport Pavillion at 5335 E Southport Rd in Southport. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Southport Pavillion, Southport, IN",
+      "eligible_cities": [
+        "Southport"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips Southport Pavillion at 5335 E Southport Rd in Southport, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "9878"
+      ]
+    },
+    {
       "external_offer_id": "MMx8m3L",
       "official_url": "https://offers.greatclips.com/MMx8m3L",
       "source": "meta_ads",
@@ -4138,6 +4276,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "4964"
+      ]
+    },
+    {
+      "external_offer_id": "P8yjQEa",
+      "official_url": "https://offers.greatclips.com/P8yjQEa",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Stones Crossing at 2710 S State Road 135 in Greenwood. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Stones Crossing, Greenwood, IN",
+      "eligible_cities": [
+        "Greenwood"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips Stones Crossing at 2710 S State Road 135 in Greenwood, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "1264"
       ]
     },
     {
@@ -4661,6 +4822,29 @@
       "terms": "Valid at Great Clips Chinguacousy Marketplace at 8990 Chinguacousy Rd in Brampton, ON. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 12, 2026. All Great Clips® salons are independently owned and operated.",
       "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8480/50707-002-1200x600-18.99.jpg",
       "discovery_confidence": "medium"
+    },
+    {
+      "external_offer_id": "SUK4QTc",
+      "official_url": "https://offers.greatclips.com/SUK4QTc",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Summerfield Plaza at 2150 Independence Dr in Greenwood. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Summerfield Plaza, Greenwood, IN",
+      "eligible_cities": [
+        "Greenwood"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips Summerfield Plaza at 2150 Independence Dr in Greenwood, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "1281"
+      ]
     },
     {
       "external_offer_id": "SWngtk3",
@@ -7555,6 +7739,29 @@
       ]
     },
     {
+      "external_offer_id": "nkwliCb",
+      "official_url": "https://offers.greatclips.com/nkwliCb",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips 25th St Center at 1762 25th Street in Columbus. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips 25th St Center, Columbus, IN",
+      "eligible_cities": [
+        "Columbus"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips 25th St Center at 1762 25th Street in Columbus, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "3837"
+      ]
+    },
+    {
       "external_offer_id": "nrcYEe9",
       "official_url": "https://offers.greatclips.com/nrcYEe9",
       "source": "meta_ads",
@@ -7712,6 +7919,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "3346"
+      ]
+    },
+    {
+      "external_offer_id": "p7tCyHC",
+      "official_url": "https://offers.greatclips.com/p7tCyHC",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Center Grove Market Place at 5899 N State Rd 135 in Greenwood. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Center Grove Market Place, Greenwood, IN",
+      "eligible_cities": [
+        "Greenwood"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips Center Grove Market Place at 5899 N State Rd 135 in Greenwood, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "7193"
       ]
     },
     {
@@ -7873,6 +8103,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "2218"
+      ]
+    },
+    {
+      "external_offer_id": "qG0mv0R",
+      "official_url": "https://offers.greatclips.com/qG0mv0R",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Noblewest Shoppes at 14753 Hazel Dell Crossing in Noblesville. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Noblewest Shoppes, Noblesville, IN",
+      "eligible_cities": [
+        "Noblesville"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips Noblewest Shoppes at 14753 Hazel Dell Crossing in Noblesville, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 13, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "9715"
       ]
     },
     {
@@ -8620,6 +8873,29 @@
       ]
     },
     {
+      "external_offer_id": "vcw7EP6",
+      "official_url": "https://offers.greatclips.com/vcw7EP6",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Saratoga Shops at 1070 W Main St in Plainfield. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Saratoga Shops, Plainfield, IN",
+      "eligible_cities": [
+        "Plainfield"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips Saratoga Shops at 1070 W Main St in Plainfield, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 14, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "9792"
+      ]
+    },
+    {
       "external_offer_id": "vweminD",
       "official_url": "https://offers.greatclips.com/vweminD",
       "source": "meta_ads",
@@ -9168,6 +9444,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "0968"
+      ]
+    },
+    {
+      "external_offer_id": "zXctTpq",
+      "official_url": "https://offers.greatclips.com/zXctTpq",
+      "source": "meta_ads",
+      "source_url": "https://dealsfinders.com/great-clips-coupons-updated-daily-local-nationwide-deals-dealsfinders/",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Marketplace at Anson at 6157 E Whitestown Pkwy in Zionsville. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Marketplace at Anson, Zionsville, IN",
+      "eligible_cities": [
+        "Zionsville"
+      ],
+      "eligible_states": [
+        "IN"
+      ],
+      "terms": "Valid at Great Clips Marketplace at Anson at 6157 E Whitestown Pkwy in Zionsville, IN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 13, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "1790"
       ]
     },
     {
