@@ -1,51 +1,28 @@
 {
-  "scraped_at": "2026-12-17T17:47:15.737Z",
+  "scraped_at": "2026-12-18T17:22:33.017Z",
   "search_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
   "offers": [
     {
-      "external_offer_id": "1IOpb1C",
-      "official_url": "https://offers.greatclips.com/1IOpb1C",
+      "external_offer_id": "4yWASyd",
+      "official_url": "https://offers.greatclips.com/4yWASyd",
       "source": "meta_ads",
       "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
       "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Wigwam Center at 126 N Stephanie St in Henderson. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "description": "Get a great haircut for $10.99 at Great Clips Safeway Plaza at 6330 E Golf Links Rd in Tucson. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
       "price": 10.99,
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Wigwam Center, Henderson, NV",
+      "geographic_description": "Great Clips Safeway Plaza, Tucson, AZ",
       "eligible_cities": [
-        "Henderson"
+        "Tucson"
       ],
       "eligible_states": [
-        "NV"
+        "AZ"
       ],
-      "terms": "Valid at Great Clips Wigwam Center at 126 N Stephanie St in Henderson, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
+      "terms": "Valid at Great Clips Safeway Plaza at 6330 E Golf Links Rd in Tucson, AZ. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 25, 2026. All Great Clips® salons are independently owned and operated.",
       "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
-        "2783"
-      ]
-    },
-    {
-      "external_offer_id": "1OJXMr6",
-      "official_url": "https://offers.greatclips.com/1OJXMr6",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Craig Marketplace at 7121 W Craig Rd in Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Craig Marketplace, Las Vegas, NV",
-      "eligible_cities": [
-        "Las Vegas"
-      ],
-      "eligible_states": [
-        "NV"
-      ],
-      "terms": "Valid at Great Clips Craig Marketplace at 7121 W Craig Rd in Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "6211"
+        "6312"
       ]
     },
     {
@@ -95,29 +72,6 @@
       ]
     },
     {
-      "external_offer_id": "6SWfXl3",
-      "official_url": "https://offers.greatclips.com/6SWfXl3",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Cheyenne Commons at 3101 N Rainbow Blvd in Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Cheyenne Commons, Las Vegas, NV",
-      "eligible_cities": [
-        "Las Vegas"
-      ],
-      "eligible_states": [
-        "NV"
-      ],
-      "terms": "Valid at Great Clips Cheyenne Commons at 3101 N Rainbow Blvd in Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "6236"
-      ]
-    },
-    {
       "external_offer_id": "6vdPfgJ",
       "official_url": "https://offers.greatclips.com/6vdPfgJ",
       "source": "meta_ads",
@@ -164,29 +118,6 @@
       ]
     },
     {
-      "external_offer_id": "9cgb2MV",
-      "official_url": "https://offers.greatclips.com/9cgb2MV",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Pahrump Valley Junction at 280 State Hwy 160 in Pahrump. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Pahrump Valley Junction, Pahrump, NV",
-      "eligible_cities": [
-        "Pahrump"
-      ],
-      "eligible_states": [
-        "NV"
-      ],
-      "terms": "Valid at Great Clips Pahrump Valley Junction at 280 State Hwy 160 in Pahrump, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "3771"
-      ]
-    },
-    {
       "external_offer_id": "9rnpzFR",
       "official_url": "https://offers.greatclips.com/9rnpzFR",
       "source": "meta_ads",
@@ -207,6 +138,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "1594"
+      ]
+    },
+    {
+      "external_offer_id": "BJHjOSx",
+      "official_url": "https://offers.greatclips.com/BJHjOSx",
+      "source": "meta_ads",
+      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
+      "title": "$12.99 Haircut",
+      "description": "Get a great haircut for $12.99 at Great Clips Promenade at Downey at 12214 Lakewood Blvd in Downey. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 12.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Promenade at Downey, Downey, CA",
+      "eligible_cities": [
+        "Downey"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips Promenade at Downey at 12214 Lakewood Blvd in Downey, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "5763"
       ]
     },
     {
@@ -233,49 +187,72 @@
       ]
     },
     {
-      "external_offer_id": "Gp5ZTr9",
-      "official_url": "https://offers.greatclips.com/Gp5ZTr9",
+      "external_offer_id": "E8Tfcwj",
+      "official_url": "https://offers.greatclips.com/E8Tfcwj",
       "source": "meta_ads",
       "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Park Central Plaza at 5960 Losee Rd in North Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
+      "title": "$15.99 Haircut",
+      "description": "Get a great haircut for $15.99 at Great Clips Ygnacio Plaza at 1833 Ygnacio Valley Rd in Walnut Creek. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 15.99,
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Park Central Plaza, North Las Vegas, NV",
+      "geographic_description": "Great Clips Ygnacio Plaza, Walnut Creek, CA",
       "eligible_cities": [
-        "North Las Vegas"
+        "Walnut Creek"
       ],
       "eligible_states": [
-        "NV"
+        "CA"
       ],
-      "terms": "Valid at Great Clips Park Central Plaza at 5960 Losee Rd in North Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "terms": "Valid at Great Clips Ygnacio Plaza at 1833 Ygnacio Valley Rd in Walnut Creek, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 30, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
-        "6231"
+        "5222"
       ]
     },
     {
-      "external_offer_id": "KIjfhlN",
-      "official_url": "https://offers.greatclips.com/KIjfhlN",
+      "external_offer_id": "KOW3v4F",
+      "official_url": "https://offers.greatclips.com/KOW3v4F",
       "source": "meta_ads",
       "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Craig and Simmons at 3073 W Craig Rd in North Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
+      "title": "$12.99 Haircut",
+      "description": "Get a great haircut for $12.99 at Great Clips Tustin Legacy at 15160 Kensington Park Dr in Tustin. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 12.99,
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Craig and Simmons, North Las Vegas, NV",
+      "geographic_description": "Great Clips Tustin Legacy, Tustin, CA",
       "eligible_cities": [
-        "North Las Vegas"
+        "Tustin"
       ],
       "eligible_states": [
-        "NV"
+        "CA"
       ],
-      "terms": "Valid at Great Clips Craig and Simmons at 3073 W Craig Rd in North Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "terms": "Valid at Great Clips Tustin Legacy at 15160 Kensington Park Dr in Tustin, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
-        "6215"
+        "1889"
+      ]
+    },
+    {
+      "external_offer_id": "KWkePbJ",
+      "official_url": "https://offers.greatclips.com/KWkePbJ",
+      "source": "meta_ads",
+      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
+      "title": "$13.99 Haircut",
+      "description": "Get a great haircut for $13.99 at Great Clips High Glen at 2018 E County Rd 540A in Lakeland. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 13.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips High Glen, Lakeland, FL",
+      "eligible_cities": [
+        "Lakeland"
+      ],
+      "eligible_states": [
+        "FL"
+      ],
+      "terms": "Valid at Great Clips High Glen at 2018 E County Rd 540A in Lakeland, FL. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 7, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8468/50707-002-1200x600-13.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "8072"
       ]
     },
     {
@@ -371,6 +348,29 @@
       ]
     },
     {
+      "external_offer_id": "RAkss4s",
+      "official_url": "https://offers.greatclips.com/RAkss4s",
+      "source": "meta_ads",
+      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
+      "title": "$15.99 Haircut",
+      "description": "Get a great haircut for $15.99 at Great Clips Sunnyvale Safeway at 138 E El Camino Real in Sunnyvale. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 15.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Sunnyvale Safeway, Sunnyvale, CA",
+      "eligible_cities": [
+        "Sunnyvale"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips Sunnyvale Safeway at 138 E El Camino Real in Sunnyvale, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 1, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "8976"
+      ]
+    },
+    {
       "external_offer_id": "Uc4JXAU",
       "official_url": "https://offers.greatclips.com/Uc4JXAU",
       "source": "meta_ads",
@@ -391,6 +391,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "9272"
+      ]
+    },
+    {
+      "external_offer_id": "Wa219j8",
+      "official_url": "https://offers.greatclips.com/Wa219j8",
+      "source": "meta_ads",
+      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
+      "title": "$15.99 Haircut",
+      "description": "Get a great haircut for $15.99 at Great Clips Pinole Vista Crossing at 1386 Fitzgerald Dr in Pinole. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 15.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Pinole Vista Crossing, Pinole, CA",
+      "eligible_cities": [
+        "Pinole"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips Pinole Vista Crossing at 1386 Fitzgerald Dr in Pinole, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 30, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "5213"
       ]
     },
     {
@@ -440,72 +463,26 @@
       ]
     },
     {
-      "external_offer_id": "dGwmuwF",
-      "official_url": "https://offers.greatclips.com/dGwmuwF",
+      "external_offer_id": "grBWNNE",
+      "official_url": "https://offers.greatclips.com/grBWNNE",
       "source": "meta_ads",
       "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Sea Breeze Village at 1750 N Buffalo Dr in Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
+      "title": "$15.99 Haircut",
+      "description": "Get a great haircut for $15.99 at Great Clips Orinda Village at 1 Camino Sobrante in Orinda. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 15.99,
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Sea Breeze Village, Las Vegas, NV",
+      "geographic_description": "Great Clips Orinda Village, Orinda, CA",
       "eligible_cities": [
-        "Las Vegas"
+        "Orinda"
       ],
       "eligible_states": [
-        "NV"
+        "CA"
       ],
-      "terms": "Valid at Great Clips Sea Breeze Village at 1750 N Buffalo Dr in Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "terms": "Valid at Great Clips Orinda Village at 1 Camino Sobrante in Orinda, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 30, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
-        "6213"
-      ]
-    },
-    {
-      "external_offer_id": "eEk5t8B",
-      "official_url": "https://offers.greatclips.com/eEk5t8B",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Joshua Tree Plaza at 1018 Nevada Way in Boulder City. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Joshua Tree Plaza, Boulder City, NV",
-      "eligible_cities": [
-        "Boulder City"
-      ],
-      "eligible_states": [
-        "NV"
-      ],
-      "terms": "Valid at Great Clips Joshua Tree Plaza at 1018 Nevada Way in Boulder City, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "3916"
-      ]
-    },
-    {
-      "external_offer_id": "efTBxUe",
-      "official_url": "https://offers.greatclips.com/efTBxUe",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Rainbow Springs at 3675 S Rainbow Blvd in Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Rainbow Springs, Las Vegas, NV",
-      "eligible_cities": [
-        "Las Vegas"
-      ],
-      "eligible_states": [
-        "NV"
-      ],
-      "terms": "Valid at Great Clips Rainbow Springs at 3675 S Rainbow Blvd in Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "0674"
+        "5230"
       ]
     },
     {
@@ -578,29 +555,6 @@
       ]
     },
     {
-      "external_offer_id": "lgJY4nW",
-      "official_url": "https://offers.greatclips.com/lgJY4nW",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Rainbow Plaza at 877 S Rainbow in Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Rainbow Plaza, Las Vegas, NV",
-      "eligible_cities": [
-        "Las Vegas"
-      ],
-      "eligible_states": [
-        "NV"
-      ],
-      "terms": "Valid at Great Clips Rainbow Plaza at 877 S Rainbow in Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "6238"
-      ]
-    },
-    {
       "external_offer_id": "mJ8Q92q",
       "official_url": "https://offers.greatclips.com/mJ8Q92q",
       "source": "meta_ads",
@@ -670,6 +624,52 @@
       ]
     },
     {
+      "external_offer_id": "ucG3py4",
+      "official_url": "https://offers.greatclips.com/ucG3py4",
+      "source": "meta_ads",
+      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
+      "title": "$19.99 Haircut",
+      "description": "Get a great haircut for $19.99 at Great Clips Novato Fair S.C. at 922 Diablo Ave in Novato. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 19.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Novato Fair S.C., Novato, CA",
+      "eligible_cities": [
+        "Novato"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips Novato Fair S.C. at 922 Diablo Ave in Novato, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 1, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8483/50707-002-1200x600-19.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "4200"
+      ]
+    },
+    {
+      "external_offer_id": "v7zkfRD",
+      "official_url": "https://offers.greatclips.com/v7zkfRD",
+      "source": "meta_ads",
+      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
+      "title": "$12.99 Haircut",
+      "description": "Get a great haircut for $12.99 at Great Clips Brook-Adams Huntington Beach at 9842 Adams Ave in Huntington Beach. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 12.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Brook-Adams Huntington Beach, Huntington Beach, CA",
+      "eligible_cities": [
+        "Huntington Beach"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips Brook-Adams Huntington Beach at 9842 Adams Ave in Huntington Beach, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "8147"
+      ]
+    },
+    {
       "external_offer_id": "wtf21Tj",
       "official_url": "https://offers.greatclips.com/wtf21Tj",
       "source": "meta_ads",
@@ -727,6 +727,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "2607"
+      ]
+    },
+    {
+      "external_offer_id": "8hNpl5K",
+      "official_url": "https://offers.greatclips.com/8hNpl5K",
+      "source": "meta_ads",
+      "source_url": "https://coupons-2save.com/greatclips",
+      "title": "$15.99 Haircut",
+      "description": "Get a great haircut for $15.99 at Great Clips Breakwater at 801 Palm Ave in Imperial Beach. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 15.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Breakwater, Imperial Beach, CA",
+      "eligible_cities": [
+        "Imperial Beach"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips Breakwater at 801 Palm Ave in Imperial Beach, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 3, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "0696"
       ]
     },
     {
@@ -796,29 +819,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "1918"
-      ]
-    },
-    {
-      "external_offer_id": "CDM2i4u",
-      "official_url": "https://offers.greatclips.com/CDM2i4u",
-      "source": "meta_ads",
-      "source_url": "https://coupons-2save.com/greatclips",
-      "title": "$11.99 Haircut",
-      "description": "Get a great haircut for $11.99 at Great Clips Houston Square at 211 Russell Pkwy in Warner Robins. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 11.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Houston Square, Warner Robins, GA",
-      "eligible_cities": [
-        "Warner Robins"
-      ],
-      "eligible_states": [
-        "GA"
-      ],
-      "terms": "Valid at Great Clips Houston Square at 211 Russell Pkwy in Warner Robins, GA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 7, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8464/50707-002-1200x600-11.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1472"
       ]
     },
     {
@@ -909,26 +909,26 @@
       ]
     },
     {
-      "external_offer_id": "RAkss4s",
-      "official_url": "https://offers.greatclips.com/RAkss4s",
+      "external_offer_id": "QfRbxmA",
+      "official_url": "https://offers.greatclips.com/QfRbxmA",
       "source": "meta_ads",
       "source_url": "https://coupons-2save.com/greatclips",
-      "title": "$15.99 Haircut",
-      "description": "Get a great haircut for $15.99 at Great Clips Sunnyvale Safeway at 138 E El Camino Real in Sunnyvale. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 15.99,
+      "title": "$11.99 Haircut",
+      "description": "Get a great haircut for $11.99 at Great Clips Village Center at 2050 Ellis Town Dr in Tracy. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 11.99,
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Sunnyvale Safeway, Sunnyvale, CA",
+      "geographic_description": "Great Clips Village Center, Tracy, CA",
       "eligible_cities": [
-        "Sunnyvale"
+        "Tracy"
       ],
       "eligible_states": [
         "CA"
       ],
-      "terms": "Valid at Great Clips Sunnyvale Safeway at 138 E El Camino Real in Sunnyvale, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 1, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
+      "terms": "Valid at Great Clips Village Center at 2050 Ellis Town Dr in Tracy, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 8, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8465/50707-002-1200x600-11.99.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
-        "8976"
+        "1525"
       ]
     },
     {
@@ -1029,29 +1029,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "4234"
-      ]
-    },
-    {
-      "external_offer_id": "d0hRVPP",
-      "official_url": "https://offers.greatclips.com/d0hRVPP",
-      "source": "meta_ads",
-      "source_url": "https://coupons-2save.com/greatclips",
-      "title": "$15.99 Haircut",
-      "description": "Get a great haircut for $15.99 at Great Clips Lawrence & Monroe at 3555 Monroe St in Santa Clara. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 15.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Lawrence & Monroe, Santa Clara, CA",
-      "eligible_cities": [
-        "Santa Clara"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Lawrence & Monroe at 3555 Monroe St in Santa Clara, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 1, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "0793"
       ]
     },
     {
@@ -1238,29 +1215,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "3868"
-      ]
-    },
-    {
-      "external_offer_id": "i5j461Y",
-      "official_url": "https://offers.greatclips.com/i5j461Y",
-      "source": "meta_ads",
-      "source_url": "https://www.weeklyadlist.com/7-99-great-clips-coupon-printable/",
-      "title": "$8.99 Haircut",
-      "description": "Get a great haircut for $8.99 at Great Clips Russell Ridge at 1475 Georgia Hwy 20 in Lawrenceville. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 8.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Russell Ridge, Lawrenceville, GA",
-      "eligible_cities": [
-        "Lawrenceville"
-      ],
-      "eligible_states": [
-        "GA"
-      ],
-      "terms": "Valid at Great Clips Russell Ridge at 1475 Georgia Hwy 20 in Lawrenceville, GA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 17, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8458/50707-002-1200x600-8.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "0854"
       ]
     },
     {
@@ -1831,26 +1785,26 @@
       ]
     },
     {
-      "external_offer_id": "BzhVIXE",
-      "official_url": "https://offers.greatclips.com/BzhVIXE",
+      "external_offer_id": "CDM2i4u",
+      "official_url": "https://offers.greatclips.com/CDM2i4u",
       "source": "meta_ads",
       "source_url": "https://coupons-2save.com/greatclips/$11-99",
       "title": "$11.99 Haircut",
-      "description": "Get a great haircut for $11.99 at Great Clips Aurora Village Center at 1611 County Rd 42 W in Burnsville. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "description": "Get a great haircut for $11.99 at Great Clips Houston Square at 211 Russell Pkwy in Warner Robins. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
       "price": 11.99,
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Aurora Village Center, Burnsville, MN",
+      "geographic_description": "Great Clips Houston Square, Warner Robins, GA",
       "eligible_cities": [
-        "Burnsville"
+        "Warner Robins"
       ],
       "eligible_states": [
-        "MN"
+        "GA"
       ],
-      "terms": "Valid at Great Clips Aurora Village Center at 1611 County Rd 42 W in Burnsville, MN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 25, 2026. All Great Clips® salons are independently owned and operated.",
+      "terms": "Valid at Great Clips Houston Square at 211 Russell Pkwy in Warner Robins, GA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 7, 2027. All Great Clips® salons are independently owned and operated.",
       "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8464/50707-002-1200x600-11.99.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
-        "0153"
+        "1472"
       ]
     },
     {
@@ -2222,29 +2176,6 @@
       ]
     },
     {
-      "external_offer_id": "KWkePbJ",
-      "official_url": "https://offers.greatclips.com/KWkePbJ",
-      "source": "meta_ads",
-      "source_url": "https://coupons-2save.com/greatclips/$13-99",
-      "title": "$13.99 Haircut",
-      "description": "Get a great haircut for $13.99 at Great Clips High Glen at 2018 E County Rd 540A in Lakeland. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 13.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips High Glen, Lakeland, FL",
-      "eligible_cities": [
-        "Lakeland"
-      ],
-      "eligible_states": [
-        "FL"
-      ],
-      "terms": "Valid at Great Clips High Glen at 2018 E County Rd 540A in Lakeland, FL. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 7, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8468/50707-002-1200x600-13.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "8072"
-      ]
-    },
-    {
       "external_offer_id": "Wm6sGty",
       "official_url": "https://offers.greatclips.com/Wm6sGty",
       "source": "meta_ads",
@@ -2498,72 +2429,26 @@
       ]
     },
     {
-      "external_offer_id": "E8Tfcwj",
-      "official_url": "https://offers.greatclips.com/E8Tfcwj",
+      "external_offer_id": "d0hRVPP",
+      "official_url": "https://offers.greatclips.com/d0hRVPP",
       "source": "meta_ads",
       "source_url": "https://coupons-2save.com/greatclips/$15-99",
       "title": "$15.99 Haircut",
-      "description": "Get a great haircut for $15.99 at Great Clips Ygnacio Plaza at 1833 Ygnacio Valley Rd in Walnut Creek. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "description": "Get a great haircut for $15.99 at Great Clips Lawrence & Monroe at 3555 Monroe St in Santa Clara. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
       "price": 15.99,
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Ygnacio Plaza, Walnut Creek, CA",
+      "geographic_description": "Great Clips Lawrence & Monroe, Santa Clara, CA",
       "eligible_cities": [
-        "Walnut Creek"
+        "Santa Clara"
       ],
       "eligible_states": [
         "CA"
       ],
-      "terms": "Valid at Great Clips Ygnacio Plaza at 1833 Ygnacio Valley Rd in Walnut Creek, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 30, 2026. All Great Clips® salons are independently owned and operated.",
+      "terms": "Valid at Great Clips Lawrence & Monroe at 3555 Monroe St in Santa Clara, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 1, 2027. All Great Clips® salons are independently owned and operated.",
       "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
-        "5222"
-      ]
-    },
-    {
-      "external_offer_id": "Wa219j8",
-      "official_url": "https://offers.greatclips.com/Wa219j8",
-      "source": "meta_ads",
-      "source_url": "https://coupons-2save.com/greatclips/$15-99",
-      "title": "$15.99 Haircut",
-      "description": "Get a great haircut for $15.99 at Great Clips Pinole Vista Crossing at 1386 Fitzgerald Dr in Pinole. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 15.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Pinole Vista Crossing, Pinole, CA",
-      "eligible_cities": [
-        "Pinole"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Pinole Vista Crossing at 1386 Fitzgerald Dr in Pinole, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 30, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "5213"
-      ]
-    },
-    {
-      "external_offer_id": "grBWNNE",
-      "official_url": "https://offers.greatclips.com/grBWNNE",
-      "source": "meta_ads",
-      "source_url": "https://coupons-2save.com/greatclips/$15-99",
-      "title": "$15.99 Haircut",
-      "description": "Get a great haircut for $15.99 at Great Clips Orinda Village at 1 Camino Sobrante in Orinda. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 15.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Orinda Village, Orinda, CA",
-      "eligible_cities": [
-        "Orinda"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Orinda Village at 1 Camino Sobrante in Orinda, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 30, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "5230"
+        "0793"
       ]
     },
     {
@@ -2728,6 +2613,259 @@
       ]
     },
     {
+      "external_offer_id": "1IOpb1C",
+      "official_url": "https://offers.greatclips.com/1IOpb1C",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/1IOpb1C",
+      "title": "$10.99 Haircut",
+      "description": "Get a great haircut for $10.99 at Great Clips Wigwam Center at 126 N Stephanie St in Henderson. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 10.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Wigwam Center, Henderson, NV",
+      "eligible_cities": [
+        "Henderson"
+      ],
+      "eligible_states": [
+        "NV"
+      ],
+      "terms": "Valid at Great Clips Wigwam Center at 126 N Stephanie St in Henderson, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "2783"
+      ]
+    },
+    {
+      "external_offer_id": "1OJXMr6",
+      "official_url": "https://offers.greatclips.com/1OJXMr6",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/1OJXMr6",
+      "title": "$10.99 Haircut",
+      "description": "Get a great haircut for $10.99 at Great Clips Craig Marketplace at 7121 W Craig Rd in Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 10.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Craig Marketplace, Las Vegas, NV",
+      "eligible_cities": [
+        "Las Vegas"
+      ],
+      "eligible_states": [
+        "NV"
+      ],
+      "terms": "Valid at Great Clips Craig Marketplace at 7121 W Craig Rd in Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "6211"
+      ]
+    },
+    {
+      "external_offer_id": "6SWfXl3",
+      "official_url": "https://offers.greatclips.com/6SWfXl3",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/6SWfXl3",
+      "title": "$10.99 Haircut",
+      "description": "Get a great haircut for $10.99 at Great Clips Cheyenne Commons at 3101 N Rainbow Blvd in Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 10.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Cheyenne Commons, Las Vegas, NV",
+      "eligible_cities": [
+        "Las Vegas"
+      ],
+      "eligible_states": [
+        "NV"
+      ],
+      "terms": "Valid at Great Clips Cheyenne Commons at 3101 N Rainbow Blvd in Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "6236"
+      ]
+    },
+    {
+      "external_offer_id": "9cgb2MV",
+      "official_url": "https://offers.greatclips.com/9cgb2MV",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/9cgb2MV",
+      "title": "$10.99 Haircut",
+      "description": "Get a great haircut for $10.99 at Great Clips Pahrump Valley Junction at 280 State Hwy 160 in Pahrump. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 10.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Pahrump Valley Junction, Pahrump, NV",
+      "eligible_cities": [
+        "Pahrump"
+      ],
+      "eligible_states": [
+        "NV"
+      ],
+      "terms": "Valid at Great Clips Pahrump Valley Junction at 280 State Hwy 160 in Pahrump, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "3771"
+      ]
+    },
+    {
+      "external_offer_id": "Gp5ZTr9",
+      "official_url": "https://offers.greatclips.com/Gp5ZTr9",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/Gp5ZTr9",
+      "title": "$10.99 Haircut",
+      "description": "Get a great haircut for $10.99 at Great Clips Park Central Plaza at 5960 Losee Rd in North Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 10.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Park Central Plaza, North Las Vegas, NV",
+      "eligible_cities": [
+        "North Las Vegas"
+      ],
+      "eligible_states": [
+        "NV"
+      ],
+      "terms": "Valid at Great Clips Park Central Plaza at 5960 Losee Rd in North Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "6231"
+      ]
+    },
+    {
+      "external_offer_id": "KIjfhlN",
+      "official_url": "https://offers.greatclips.com/KIjfhlN",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/KIjfhlN",
+      "title": "$10.99 Haircut",
+      "description": "Get a great haircut for $10.99 at Great Clips Craig and Simmons at 3073 W Craig Rd in North Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 10.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Craig and Simmons, North Las Vegas, NV",
+      "eligible_cities": [
+        "North Las Vegas"
+      ],
+      "eligible_states": [
+        "NV"
+      ],
+      "terms": "Valid at Great Clips Craig and Simmons at 3073 W Craig Rd in North Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "6215"
+      ]
+    },
+    {
+      "external_offer_id": "dGwmuwF",
+      "official_url": "https://offers.greatclips.com/dGwmuwF",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/dGwmuwF",
+      "title": "$10.99 Haircut",
+      "description": "Get a great haircut for $10.99 at Great Clips Sea Breeze Village at 1750 N Buffalo Dr in Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 10.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Sea Breeze Village, Las Vegas, NV",
+      "eligible_cities": [
+        "Las Vegas"
+      ],
+      "eligible_states": [
+        "NV"
+      ],
+      "terms": "Valid at Great Clips Sea Breeze Village at 1750 N Buffalo Dr in Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "6213"
+      ]
+    },
+    {
+      "external_offer_id": "eEk5t8B",
+      "official_url": "https://offers.greatclips.com/eEk5t8B",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/eEk5t8B",
+      "title": "$10.99 Haircut",
+      "description": "Get a great haircut for $10.99 at Great Clips Joshua Tree Plaza at 1018 Nevada Way in Boulder City. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 10.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Joshua Tree Plaza, Boulder City, NV",
+      "eligible_cities": [
+        "Boulder City"
+      ],
+      "eligible_states": [
+        "NV"
+      ],
+      "terms": "Valid at Great Clips Joshua Tree Plaza at 1018 Nevada Way in Boulder City, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "3916"
+      ]
+    },
+    {
+      "external_offer_id": "efTBxUe",
+      "official_url": "https://offers.greatclips.com/efTBxUe",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/efTBxUe",
+      "title": "$10.99 Haircut",
+      "description": "Get a great haircut for $10.99 at Great Clips Rainbow Springs at 3675 S Rainbow Blvd in Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 10.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Rainbow Springs, Las Vegas, NV",
+      "eligible_cities": [
+        "Las Vegas"
+      ],
+      "eligible_states": [
+        "NV"
+      ],
+      "terms": "Valid at Great Clips Rainbow Springs at 3675 S Rainbow Blvd in Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "0674"
+      ]
+    },
+    {
+      "external_offer_id": "lgJY4nW",
+      "official_url": "https://offers.greatclips.com/lgJY4nW",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/lgJY4nW",
+      "title": "$10.99 Haircut",
+      "description": "Get a great haircut for $10.99 at Great Clips Rainbow Plaza at 877 S Rainbow in Las Vegas. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 10.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Rainbow Plaza, Las Vegas, NV",
+      "eligible_cities": [
+        "Las Vegas"
+      ],
+      "eligible_states": [
+        "NV"
+      ],
+      "terms": "Valid at Great Clips Rainbow Plaza at 877 S Rainbow in Las Vegas, NV. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 24, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "6238"
+      ]
+    },
+    {
+      "external_offer_id": "BzhVIXE",
+      "official_url": "https://offers.greatclips.com/BzhVIXE",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/BzhVIXE",
+      "title": "$11.99 Haircut",
+      "description": "Get a great haircut for $11.99 at Great Clips Aurora Village Center at 1611 County Rd 42 W in Burnsville. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 11.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Aurora Village Center, Burnsville, MN",
+      "eligible_cities": [
+        "Burnsville"
+      ],
+      "eligible_states": [
+        "MN"
+      ],
+      "terms": "Valid at Great Clips Aurora Village Center at 1611 County Rd 42 W in Burnsville, MN. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 25, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8464/50707-002-1200x600-11.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "0153"
+      ]
+    },
+    {
       "external_offer_id": "08QXhuP",
       "official_url": "https://offers.greatclips.com/08QXhuP",
       "source": "meta_ads",
@@ -2816,52 +2954,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "0839"
-      ]
-    },
-    {
-      "external_offer_id": "1UiMu7R",
-      "official_url": "https://offers.greatclips.com/1UiMu7R",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/1UiMu7R",
-      "title": "$11.99 Haircut",
-      "description": "Get a great haircut for $11.99 at Great Clips State Street Crossing at 6889 State Rd in Saline. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 11.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips State Street Crossing, Saline, MI",
-      "eligible_cities": [
-        "Saline"
-      ],
-      "eligible_states": [
-        "MI"
-      ],
-      "terms": "Valid at Great Clips State Street Crossing at 6889 State Rd in Saline, MI. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 17, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8464/50707-002-1200x600-11.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "9443"
-      ]
-    },
-    {
-      "external_offer_id": "1Z4L377",
-      "official_url": "https://offers.greatclips.com/1Z4L377",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/1Z4L377",
-      "title": "$11.99 Haircut",
-      "description": "Get a great haircut for $11.99 at Great Clips Milford Center at 149 S Milford Rd in Milford. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 11.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Milford Center, Milford, MI",
-      "eligible_cities": [
-        "Milford"
-      ],
-      "eligible_states": [
-        "MI"
-      ],
-      "terms": "Valid at Great Clips Milford Center at 149 S Milford Rd in Milford, MI. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 17, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8464/50707-002-1200x600-11.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1731"
       ]
     },
     {
@@ -3094,29 +3186,6 @@
       ]
     },
     {
-      "external_offer_id": "4yWASyd",
-      "official_url": "https://offers.greatclips.com/4yWASyd",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/4yWASyd",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Safeway Plaza at 6330 E Golf Links Rd in Tucson. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Safeway Plaza, Tucson, AZ",
-      "eligible_cities": [
-        "Tucson"
-      ],
-      "eligible_states": [
-        "AZ"
-      ],
-      "terms": "Valid at Great Clips Safeway Plaza at 6330 E Golf Links Rd in Tucson, AZ. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 25, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "6312"
-      ]
-    },
-    {
       "external_offer_id": "5AfodgH",
       "official_url": "https://offers.greatclips.com/5AfodgH",
       "source": "meta_ads",
@@ -3324,29 +3393,6 @@
       ]
     },
     {
-      "external_offer_id": "AHOQ3ZC",
-      "official_url": "https://offers.greatclips.com/AHOQ3ZC",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/AHOQ3ZC",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Quail Springs at 14220 N Pennsylvania Ave in Oklahoma City. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Quail Springs, Oklahoma City, OK",
-      "eligible_cities": [
-        "Oklahoma City"
-      ],
-      "eligible_states": [
-        "OK"
-      ],
-      "terms": "Valid at Great Clips Quail Springs at 14220 N Pennsylvania Ave in Oklahoma City, OK. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 17, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1639"
-      ]
-    },
-    {
       "external_offer_id": "AHddd8a",
       "official_url": "https://offers.greatclips.com/AHddd8a",
       "source": "meta_ads",
@@ -3503,29 +3549,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "9248"
-      ]
-    },
-    {
-      "external_offer_id": "BJHjOSx",
-      "official_url": "https://offers.greatclips.com/BJHjOSx",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/BJHjOSx",
-      "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 at Great Clips Promenade at Downey at 12214 Lakewood Blvd in Downey. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 12.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Promenade at Downey, Downey, CA",
-      "eligible_cities": [
-        "Downey"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Promenade at Downey at 12214 Lakewood Blvd in Downey, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "5763"
       ]
     },
     {
@@ -4273,29 +4296,6 @@
       ]
     },
     {
-      "external_offer_id": "KOW3v4F",
-      "official_url": "https://offers.greatclips.com/KOW3v4F",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/KOW3v4F",
-      "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 at Great Clips Tustin Legacy at 15160 Kensington Park Dr in Tustin. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 12.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Tustin Legacy, Tustin, CA",
-      "eligible_cities": [
-        "Tustin"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Tustin Legacy at 15160 Kensington Park Dr in Tustin, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1889"
-      ]
-    },
-    {
       "external_offer_id": "KVJbBT0",
       "official_url": "https://offers.greatclips.com/KVJbBT0",
       "source": "meta_ads",
@@ -4384,29 +4384,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "3946"
-      ]
-    },
-    {
-      "external_offer_id": "MMx8m3L",
-      "official_url": "https://offers.greatclips.com/MMx8m3L",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/MMx8m3L",
-      "title": "$11.99 Haircut",
-      "description": "Get a great haircut for $11.99 at Great Clips Plymouth Road Plaza at 2793 Plymouth Rd in Ann Arbor. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 11.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Plymouth Road Plaza, Ann Arbor, MI",
-      "eligible_cities": [
-        "Ann Arbor"
-      ],
-      "eligible_states": [
-        "MI"
-      ],
-      "terms": "Valid at Great Clips Plymouth Road Plaza at 2793 Plymouth Rd in Ann Arbor, MI. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 17, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8464/50707-002-1200x600-11.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1995"
       ]
     },
     {
@@ -4881,29 +4858,6 @@
       ]
     },
     {
-      "external_offer_id": "RnXOuBe",
-      "official_url": "https://offers.greatclips.com/RnXOuBe",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/RnXOuBe",
-      "title": "$11.99 Haircut",
-      "description": "Get a great haircut for $11.99 at Great Clips Marketplace at College Park at 17392 Haggerty Rd in Livonia. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 11.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Marketplace at College Park, Livonia, MI",
-      "eligible_cities": [
-        "Livonia"
-      ],
-      "eligible_states": [
-        "MI"
-      ],
-      "terms": "Valid at Great Clips Marketplace at College Park at 17392 Haggerty Rd in Livonia, MI. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 17, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8464/50707-002-1200x600-11.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1743"
-      ]
-    },
-    {
       "external_offer_id": "RqZLnDn",
       "official_url": "https://offers.greatclips.com/RqZLnDn",
       "source": "meta_ads",
@@ -5176,29 +5130,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "2197"
-      ]
-    },
-    {
-      "external_offer_id": "UVIEaWt",
-      "official_url": "https://offers.greatclips.com/UVIEaWt",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/UVIEaWt",
-      "title": "$2.99 Haircut",
-      "description": "Get a great haircut for $2.99 at Great Clips RK Center Marlborough at 197 Boston Post Rd W in Marlborough. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 2.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips RK Center Marlborough, Marlborough, MA",
-      "eligible_cities": [
-        "Marlborough"
-      ],
-      "eligible_states": [
-        "MA"
-      ],
-      "terms": "Valid at Great Clips RK Center Marlborough at 197 Boston Post Rd W in Marlborough, MA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 17, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8445/50707-002-1200x600-2.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "4252"
       ]
     },
     {
@@ -5638,29 +5569,6 @@
       ]
     },
     {
-      "external_offer_id": "cHtSxZ9",
-      "official_url": "https://offers.greatclips.com/cHtSxZ9",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/cHtSxZ9",
-      "title": "$2.99 Haircut",
-      "description": "Get a great haircut for $2.99 at Great Clips RK Center - Fall River at 4171 North Main Street in Fall River. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 2.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips RK Center - Fall River, Fall River, MA",
-      "eligible_cities": [
-        "Fall River"
-      ],
-      "eligible_states": [
-        "MA"
-      ],
-      "terms": "Valid at Great Clips RK Center - Fall River at 4171 North Main Street in Fall River, MA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 17, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8445/50707-002-1200x600-2.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "4234"
-      ]
-    },
-    {
       "external_offer_id": "cJrfRUC",
       "official_url": "https://offers.greatclips.com/cJrfRUC",
       "source": "meta_ads",
@@ -5891,29 +5799,6 @@
       ]
     },
     {
-      "external_offer_id": "eqVUlVk",
-      "official_url": "https://offers.greatclips.com/eqVUlVk",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/eqVUlVk",
-      "title": "$2.99 Haircut",
-      "description": "Get a great haircut for $2.99 at Great Clips Riverside Landing at 81 Coggeshall St in New Bedford. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 2.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Riverside Landing, New Bedford, MA",
-      "eligible_cities": [
-        "New Bedford"
-      ],
-      "eligible_states": [
-        "MA"
-      ],
-      "terms": "Valid at Great Clips Riverside Landing at 81 Coggeshall St in New Bedford, MA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 17, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8445/50707-002-1200x600-2.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "2400"
-      ]
-    },
-    {
       "external_offer_id": "exj59qP",
       "official_url": "https://offers.greatclips.com/exj59qP",
       "source": "meta_ads",
@@ -6025,29 +5910,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "9641"
-      ]
-    },
-    {
-      "external_offer_id": "fzNkPP3",
-      "official_url": "https://offers.greatclips.com/fzNkPP3",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/fzNkPP3",
-      "title": "$11.99 Haircut",
-      "description": "Get a great haircut for $11.99 at Great Clips Scio Square at 5609 Jackson Rd in Ann Arbor. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 11.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Scio Square, Ann Arbor, MI",
-      "eligible_cities": [
-        "Ann Arbor"
-      ],
-      "eligible_states": [
-        "MI"
-      ],
-      "terms": "Valid at Great Clips Scio Square at 5609 Jackson Rd in Ann Arbor, MI. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 17, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8464/50707-002-1200x600-11.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "3546"
       ]
     },
     {
@@ -7345,29 +7207,6 @@
       ]
     },
     {
-      "external_offer_id": "ucG3py4",
-      "official_url": "https://offers.greatclips.com/ucG3py4",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/ucG3py4",
-      "title": "$19.99 Haircut",
-      "description": "Get a great haircut for $19.99 at Great Clips Novato Fair S.C. at 922 Diablo Ave in Novato. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 19.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Novato Fair S.C., Novato, CA",
-      "eligible_cities": [
-        "Novato"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Novato Fair S.C. at 922 Diablo Ave in Novato, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 1, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8483/50707-002-1200x600-19.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "4200"
-      ]
-    },
-    {
       "external_offer_id": "ucMgmGi",
       "official_url": "https://offers.greatclips.com/ucMgmGi",
       "source": "meta_ads",
@@ -7410,29 +7249,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "3929"
-      ]
-    },
-    {
-      "external_offer_id": "v7zkfRD",
-      "official_url": "https://offers.greatclips.com/v7zkfRD",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/v7zkfRD",
-      "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 at Great Clips Brook-Adams Huntington Beach at 9842 Adams Ave in Huntington Beach. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 12.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Brook-Adams Huntington Beach, Huntington Beach, CA",
-      "eligible_cities": [
-        "Huntington Beach"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Brook-Adams Huntington Beach at 9842 Adams Ave in Huntington Beach, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "8147"
       ]
     },
     {
