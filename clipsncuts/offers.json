@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T18:39:02.319Z",
+  "scraped_at": "2026-12-24T17:19:57.337Z",
   "search_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
   "offers": [
     {
@@ -69,6 +69,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "7087"
+      ]
+    },
+    {
+      "external_offer_id": "8hNpl5K",
+      "official_url": "https://offers.greatclips.com/8hNpl5K",
+      "source": "meta_ads",
+      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
+      "title": "$15.99 Haircut",
+      "description": "Get a great haircut for $15.99 at Great Clips Breakwater at 801 Palm Ave in Imperial Beach. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 15.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Breakwater, Imperial Beach, CA",
+      "eligible_cities": [
+        "Imperial Beach"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips Breakwater at 801 Palm Ave in Imperial Beach, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 3, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "0696"
       ]
     },
     {
@@ -164,29 +187,6 @@
       ]
     },
     {
-      "external_offer_id": "MqFSZm2",
-      "official_url": "https://offers.greatclips.com/MqFSZm2",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$13.99 Haircut",
-      "description": "Get a great haircut for $13.99 at Great Clips Shops at West Falls Church at 7395 G Route 29 in Falls Church. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 13.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Shops at West Falls Church, Falls Church, VA",
-      "eligible_cities": [
-        "Falls Church"
-      ],
-      "eligible_states": [
-        "VA"
-      ],
-      "terms": "Valid at Great Clips Shops at West Falls Church at 7395 G Route 29 in Falls Church, VA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 30, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8468/50707-002-1200x600-13.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "4158"
-      ]
-    },
-    {
       "external_offer_id": "NcUHjMu",
       "official_url": "https://offers.greatclips.com/NcUHjMu",
       "source": "meta_ads",
@@ -279,6 +279,17 @@
       ]
     },
     {
+      "external_offer_id": "R9DYnaT",
+      "official_url": "https://offers.greatclips.com/R9DYnaT",
+      "source": "meta_ads",
+      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
+      "title": "DIGITAL_SSAP_14.99_BL",
+      "description": "Obtenga un gran corte de cabello por $14.99 solamente en Great Clips Chicago - Medical District en 1651 W Roosevelt Rd en Chicago. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "terms": "Válido solamente en Great Clips Chicago - Medical District en 1651 W Roosevelt Rd en Chicago, IL. No es válido con ninguna otra oferta. Límite de un cupón por cliente. No se aceptan copias. Pueden aplicarse impuestos. Vence el Dec 31, 2026. Todos los establecimientos Great Clips® son de propiedad y operación independiente.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/18249/69560-002-1200x600-Bilingual-Sparkfly-1499.jpg",
+      "discovery_confidence": "low"
+    },
+    {
       "external_offer_id": "RAkss4s",
       "official_url": "https://offers.greatclips.com/RAkss4s",
       "source": "meta_ads",
@@ -299,29 +310,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "8976"
-      ]
-    },
-    {
-      "external_offer_id": "Uc4JXAU",
-      "official_url": "https://offers.greatclips.com/Uc4JXAU",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$10.99 Haircut",
-      "description": "Get a great haircut for $10.99 at Great Clips Presidential Square at 813 Boardman Poland Rd in Boardman. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 10.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Presidential Square, Boardman, OH",
-      "eligible_cities": [
-        "Boardman"
-      ],
-      "eligible_states": [
-        "OH"
-      ],
-      "terms": "Valid at Great Clips Presidential Square at 813 Boardman Poland Rd in Boardman, OH. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 30, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "9272"
       ]
     },
     {
@@ -712,17 +700,17 @@
       "source": "meta_ads",
       "source_url": "https://coupons-2save.com/greatclips",
       "title": "$4.99 Haircut",
-      "description": "Get a great haircut for $4.99 at Great Clips Fullerton Plaza at 7927 Belair Rd in Baltimore. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "description": "Get a great haircut for $4.99 at Great Clips Fullerton Plaza at 7927 Belair Rd in Nottingham. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
       "price": 4.99,
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Fullerton Plaza, Baltimore, MD",
+      "geographic_description": "Great Clips Fullerton Plaza, Nottingham, MD",
       "eligible_cities": [
-        "Baltimore"
+        "Nottingham"
       ],
       "eligible_states": [
         "MD"
       ],
-      "terms": "Valid at Great Clips Fullerton Plaza at 7927 Belair Rd in Baltimore, MD. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 29, 2026. All Great Clips® salons are independently owned and operated.",
+      "terms": "Valid at Great Clips Fullerton Plaza at 7927 Belair Rd in Nottingham, MD. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 29, 2026. All Great Clips® salons are independently owned and operated.",
       "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8450/50707-002-1200x600-4.99.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
@@ -775,29 +763,6 @@
       ]
     },
     {
-      "external_offer_id": "8hNpl5K",
-      "official_url": "https://offers.greatclips.com/8hNpl5K",
-      "source": "meta_ads",
-      "source_url": "https://coupons-2save.com/greatclips",
-      "title": "$15.99 Haircut",
-      "description": "Get a great haircut for $15.99 at Great Clips Breakwater at 801 Palm Ave in Imperial Beach. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 15.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Breakwater, Imperial Beach, CA",
-      "eligible_cities": [
-        "Imperial Beach"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Breakwater at 801 Palm Ave in Imperial Beach, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 3, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "0696"
-      ]
-    },
-    {
       "external_offer_id": "9auaa1X",
       "official_url": "https://offers.greatclips.com/9auaa1X",
       "source": "meta_ads",
@@ -818,6 +783,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "6333"
+      ]
+    },
+    {
+      "external_offer_id": "BG6Nyf7",
+      "official_url": "https://offers.greatclips.com/BG6Nyf7",
+      "source": "meta_ads",
+      "source_url": "https://coupons-2save.com/greatclips",
+      "title": "$14.99 Haircut",
+      "description": "Get a great haircut for $14.99 at Great Clips Shops at West Falls Church at 7395 G Route 29 in Falls Church. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 14.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Shops at West Falls Church, Falls Church, VA",
+      "eligible_cities": [
+        "Falls Church"
+      ],
+      "eligible_states": [
+        "VA"
+      ],
+      "terms": "Valid at Great Clips Shops at West Falls Church at 7395 G Route 29 in Falls Church, VA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 27, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "4158"
       ]
     },
     {
@@ -867,17 +855,17 @@
       "source": "meta_ads",
       "source_url": "https://coupons-2save.com/greatclips",
       "title": "$4.99 Haircut",
-      "description": "Get a great haircut for $4.99 at Great Clips Fullerton Plaza at 7927 Belair Rd in Baltimore. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "description": "Get a great haircut for $4.99 at Great Clips Fullerton Plaza at 7927 Belair Rd in Nottingham. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
       "price": 4.99,
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Fullerton Plaza, Baltimore, MD",
+      "geographic_description": "Great Clips Fullerton Plaza, Nottingham, MD",
       "eligible_cities": [
-        "Baltimore"
+        "Nottingham"
       ],
       "eligible_states": [
         "MD"
       ],
-      "terms": "Valid at Great Clips Fullerton Plaza at 7927 Belair Rd in Baltimore, MD. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 22, 2027. All Great Clips® salons are independently owned and operated.",
+      "terms": "Valid at Great Clips Fullerton Plaza at 7927 Belair Rd in Nottingham, MD. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 22, 2027. All Great Clips® salons are independently owned and operated.",
       "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8450/50707-002-1200x600-4.99.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
@@ -1089,24 +1077,6 @@
       ]
     },
     {
-      "external_offer_id": "YMagNUR",
-      "official_url": "https://offers.greatclips.com/YMagNUR",
-      "source": "meta_ads",
-      "source_url": "https://coupons-2save.com/greatclips",
-      "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 only at participating Cheyenne area Great Clips salons. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 12.99,
-      "geographic_type": "city",
-      "geographic_description": "Cheyenne area",
-      "eligible_cities": [
-        "Cheyenne"
-      ],
-      "eligible_states": [],
-      "terms": "Valid only at participating Cheyenne area Great Clips salons . Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Offer expires Dec 23, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/22387/50707-002-1200x600-12.99.jpg",
-      "discovery_confidence": "medium"
-    },
-    {
       "external_offer_id": "ZhsXrvl",
       "official_url": "https://offers.greatclips.com/ZhsXrvl",
       "source": "meta_ads",
@@ -1176,29 +1146,6 @@
       ]
     },
     {
-      "external_offer_id": "i0NxDZk",
-      "official_url": "https://offers.greatclips.com/i0NxDZk",
-      "source": "meta_ads",
-      "source_url": "https://coupons-2save.com/greatclips",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Poway Plaza at 13315 Poway Rd in Poway. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Poway Plaza, Poway, CA",
-      "eligible_cities": [
-        "Poway"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Poway Plaza at 13315 Poway Rd in Poway, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 8, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "3809"
-      ]
-    },
-    {
       "external_offer_id": "jssaQtm",
       "official_url": "https://offers.greatclips.com/jssaQtm",
       "source": "meta_ads",
@@ -1245,24 +1192,6 @@
       ]
     },
     {
-      "external_offer_id": "oLyMMcQ",
-      "official_url": "https://offers.greatclips.com/oLyMMcQ",
-      "source": "meta_ads",
-      "source_url": "https://coupons-2save.com/greatclips",
-      "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 only at participating Casper area Great Clips salons. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 12.99,
-      "geographic_type": "city",
-      "geographic_description": "Casper area",
-      "eligible_cities": [
-        "Casper"
-      ],
-      "eligible_states": [],
-      "terms": "Valid only at participating Casper area Great Clips salons. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Offer expires Dec 23, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/22388/50707-002-1200x600-12.99.jpg",
-      "discovery_confidence": "medium"
-    },
-    {
       "external_offer_id": "zHFLr5z",
       "official_url": "https://offers.greatclips.com/zHFLr5z",
       "source": "meta_ads",
@@ -1283,6 +1212,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "5222"
+      ]
+    },
+    {
+      "external_offer_id": "zhHppxs",
+      "official_url": "https://offers.greatclips.com/zhHppxs",
+      "source": "meta_ads",
+      "source_url": "https://coupons-2save.com/greatclips",
+      "title": "$12.99 Haircut",
+      "description": "Get a great haircut for $12.99 at Great Clips Tassajara Crossing at 3478 Camino Tassajara Rd in Danville. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 12.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Tassajara Crossing, Danville, CA",
+      "eligible_cities": [
+        "Danville"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips Tassajara Crossing at 3478 Camino Tassajara Rd in Danville, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 8, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "2681"
       ]
     },
     {
@@ -2152,6 +2104,29 @@
       ]
     },
     {
+      "external_offer_id": "0X5vgvY",
+      "official_url": "https://offers.greatclips.com/0X5vgvY",
+      "source": "meta_ads",
+      "source_url": "https://coupons-2save.com/greatclips/$12-99",
+      "title": "$12.99 Haircut",
+      "description": "Get a great haircut for $12.99 at Great Clips Lakeland Plaza at 551 Lakeland Plaza in Cumming. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 12.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Lakeland Plaza, Cumming, GA",
+      "eligible_cities": [
+        "Cumming"
+      ],
+      "eligible_states": [
+        "GA"
+      ],
+      "terms": "Valid at Great Clips Lakeland Plaza at 551 Lakeland Plaza in Cumming, GA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 7, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "0839"
+      ]
+    },
+    {
       "external_offer_id": "9b4u2Ih",
       "official_url": "https://offers.greatclips.com/9b4u2Ih",
       "source": "meta_ads",
@@ -2244,26 +2219,26 @@
       ]
     },
     {
-      "external_offer_id": "zhHppxs",
-      "official_url": "https://offers.greatclips.com/zhHppxs",
+      "external_offer_id": "xrsn6rC",
+      "official_url": "https://offers.greatclips.com/xrsn6rC",
       "source": "meta_ads",
       "source_url": "https://coupons-2save.com/greatclips/$12-99",
       "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 at Great Clips Tassajara Crossing at 3478 Camino Tassajara Rd in Danville. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "description": "Get a great haircut for $12.99 at Great Clips Dacula Village at 720 Dacula Rd in Dacula. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
       "price": 12.99,
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Tassajara Crossing, Danville, CA",
+      "geographic_description": "Great Clips Dacula Village, Dacula, GA",
       "eligible_cities": [
-        "Danville"
+        "Dacula"
       ],
       "eligible_states": [
-        "CA"
+        "GA"
       ],
-      "terms": "Valid at Great Clips Tassajara Crossing at 3478 Camino Tassajara Rd in Danville, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 8, 2027. All Great Clips® salons are independently owned and operated.",
+      "terms": "Valid at Great Clips Dacula Village at 720 Dacula Rd in Dacula, GA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 7, 2027. All Great Clips® salons are independently owned and operated.",
       "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
-        "2681"
+        "0970"
       ]
     },
     {
@@ -2474,29 +2449,6 @@
       ]
     },
     {
-      "external_offer_id": "Y1j4gAL",
-      "official_url": "https://offers.greatclips.com/Y1j4gAL",
-      "source": "meta_ads",
-      "source_url": "https://coupons-2save.com/greatclips/$14-99",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Town and Country Shopping Center at 621 San Ramon Valley Blvd in Danville. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Town and Country Shopping Center, Danville, CA",
-      "eligible_cities": [
-        "Danville"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Town and Country Shopping Center at 621 San Ramon Valley Blvd in Danville, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 31, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "5220"
-      ]
-    },
-    {
       "external_offer_id": "hBs5z86",
       "official_url": "https://offers.greatclips.com/hBs5z86",
       "source": "meta_ads",
@@ -2517,6 +2469,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "4545"
+      ]
+    },
+    {
+      "external_offer_id": "i0NxDZk",
+      "official_url": "https://offers.greatclips.com/i0NxDZk",
+      "source": "meta_ads",
+      "source_url": "https://coupons-2save.com/greatclips/$14-99",
+      "title": "$14.99 Haircut",
+      "description": "Get a great haircut for $14.99 at Great Clips Poway Plaza at 13315 Poway Rd in Poway. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 14.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Poway Plaza, Poway, CA",
+      "eligible_cities": [
+        "Poway"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips Poway Plaza at 13315 Poway Rd in Poway, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 8, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "3809"
       ]
     },
     {
@@ -2862,6 +2837,75 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "4252"
+      ]
+    },
+    {
+      "external_offer_id": "MqFSZm2",
+      "official_url": "https://offers.greatclips.com/MqFSZm2",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/MqFSZm2",
+      "title": "$13.99 Haircut",
+      "description": "Get a great haircut for $13.99 at Great Clips Shops at West Falls Church at 7395 G Route 29 in Falls Church. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 13.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Shops at West Falls Church, Falls Church, VA",
+      "eligible_cities": [
+        "Falls Church"
+      ],
+      "eligible_states": [
+        "VA"
+      ],
+      "terms": "Valid at Great Clips Shops at West Falls Church at 7395 G Route 29 in Falls Church, VA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 30, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8468/50707-002-1200x600-13.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "4158"
+      ]
+    },
+    {
+      "external_offer_id": "Uc4JXAU",
+      "official_url": "https://offers.greatclips.com/Uc4JXAU",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/Uc4JXAU",
+      "title": "$10.99 Haircut",
+      "description": "Get a great haircut for $10.99 at Great Clips Presidential Square at 813 Boardman Poland Rd in Boardman. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 10.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Presidential Square, Boardman, OH",
+      "eligible_cities": [
+        "Boardman"
+      ],
+      "eligible_states": [
+        "OH"
+      ],
+      "terms": "Valid at Great Clips Presidential Square at 813 Boardman Poland Rd in Boardman, OH. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 30, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8462/50707-002-1200x600-10.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "9272"
+      ]
+    },
+    {
+      "external_offer_id": "Y1j4gAL",
+      "official_url": "https://offers.greatclips.com/Y1j4gAL",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/Y1j4gAL",
+      "title": "$14.99 Haircut",
+      "description": "Get a great haircut for $14.99 at Great Clips Town and Country Shopping Center at 621 San Ramon Valley Blvd in Danville. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 14.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Town and Country Shopping Center, Danville, CA",
+      "eligible_cities": [
+        "Danville"
+      ],
+      "eligible_states": [
+        "CA"
+      ],
+      "terms": "Valid at Great Clips Town and Country Shopping Center at 621 San Ramon Valley Blvd in Danville, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 31, 2026. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "5220"
       ]
     },
     {
@@ -3414,29 +3458,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "1834"
-      ]
-    },
-    {
-      "external_offer_id": "0X5vgvY",
-      "official_url": "https://offers.greatclips.com/0X5vgvY",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/0X5vgvY",
-      "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 at Great Clips Lakeland Plaza at 551 Lakeland Plaza in Cumming. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 12.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Lakeland Plaza, Cumming, GA",
-      "eligible_cities": [
-        "Cumming"
-      ],
-      "eligible_states": [
-        "GA"
-      ],
-      "terms": "Valid at Great Clips Lakeland Plaza at 551 Lakeland Plaza in Cumming, GA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 7, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "0839"
       ]
     },
     {
@@ -6844,29 +6865,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "6313"
-      ]
-    },
-    {
-      "external_offer_id": "xrsn6rC",
-      "official_url": "https://offers.greatclips.com/xrsn6rC",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/xrsn6rC",
-      "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 at Great Clips Dacula Village at 720 Dacula Rd in Dacula. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 12.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Dacula Village, Dacula, GA",
-      "eligible_cities": [
-        "Dacula"
-      ],
-      "eligible_states": [
-        "GA"
-      ],
-      "terms": "Valid at Great Clips Dacula Village at 720 Dacula Rd in Dacula, GA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 7, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "0970"
       ]
     },
     {
