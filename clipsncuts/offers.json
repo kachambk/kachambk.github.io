@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-26T22:54:54.200Z",
+  "scraped_at": "2026-12-27T11:50:09.930Z",
   "search_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
   "offers": [
     {
@@ -23,29 +23,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "2544"
-      ]
-    },
-    {
-      "external_offer_id": "8hNpl5K",
-      "official_url": "https://offers.greatclips.com/8hNpl5K",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$15.99 Haircut",
-      "description": "Get a great haircut for $15.99 at Great Clips Breakwater at 801 Palm Ave in Imperial Beach. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 15.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Breakwater, Imperial Beach, CA",
-      "eligible_cities": [
-        "Imperial Beach"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Breakwater at 801 Palm Ave in Imperial Beach, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 3, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "0696"
       ]
     },
     {
@@ -299,6 +276,29 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "2829"
+      ]
+    },
+    {
+      "external_offer_id": "c3BKT0S",
+      "official_url": "https://offers.greatclips.com/c3BKT0S",
+      "source": "meta_ads",
+      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
+      "title": "$9.99 Haircut",
+      "description": "Get a great haircut for $9.99 at Great Clips Coldwater Creek at 2128 W Oaklawn Rd in Pleasanton. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 9.99,
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Coldwater Creek, Pleasanton, TX",
+      "eligible_cities": [
+        "Pleasanton"
+      ],
+      "eligible_states": [
+        "TX"
+      ],
+      "terms": "Valid at Great Clips Coldwater Creek at 2128 W Oaklawn Rd in Pleasanton, TX. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 7, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8460/50707-002-1200x600-9.99.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "8667"
       ]
     },
     {
@@ -730,25 +730,26 @@
       ]
     },
     {
-      "external_offer_id": "4e4sfmP",
-      "official_url": "https://offers.greatclips.com/4e4sfmP",
+      "external_offer_id": "8hNpl5K",
+      "official_url": "https://offers.greatclips.com/8hNpl5K",
       "source": "meta_ads",
       "source_url": "https://coupons-2save.com/greatclips",
-      "title": "$10.00 Off Haircut",
-      "description": "Get a great haircut for $10.00 off at Great Clips Caldwell at 2713 Blaine St in Caldwell. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "title": "$15.99 Haircut",
+      "description": "Get a great haircut for $15.99 at Great Clips Breakwater at 801 Palm Ave in Imperial Beach. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "price": 15.99,
       "geographic_type": "salon",
-      "geographic_description": "Great Clips Caldwell, Caldwell, ID",
+      "geographic_description": "Great Clips Breakwater, Imperial Beach, CA",
       "eligible_cities": [
-        "Caldwell"
+        "Imperial Beach"
       ],
       "eligible_states": [
-        "ID"
+        "CA"
       ],
-      "terms": "Valid at Great Clips Caldwell at 2713 Blaine St in Caldwell, ID. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8438/50707-002-1200x600-US-Sparkfly-10off.jpg",
+      "terms": "Valid at Great Clips Breakwater at 801 Palm Ave in Imperial Beach, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 3, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
       "discovery_confidence": "high",
       "eligible_salon_ids": [
-        "2607"
+        "0696"
       ]
     },
     {
@@ -1822,28 +1823,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "3459"
-      ]
-    },
-    {
-      "external_offer_id": "nQuc9cj",
-      "official_url": "https://offers.greatclips.com/nQuc9cj",
-      "source": "meta_ads",
-      "source_url": "https://coupons-2save.com/greatclips/$5off",
-      "title": "$10.00 Off Haircut",
-      "description": "Get a great haircut for $10.00 off at Great Clips Caldwell Shops on the Boulevard at 5205 Cleveland Blvd in Caldwell. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Caldwell Shops on the Boulevard, Caldwell, ID",
-      "eligible_cities": [
-        "Caldwell"
-      ],
-      "eligible_states": [
-        "ID"
-      ],
-      "terms": "Valid at Great Clips Caldwell Shops on the Boulevard at 5205 Cleveland Blvd in Caldwell, ID. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8438/50707-002-1200x600-US-Sparkfly-10off.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "3080"
       ]
     },
     {
@@ -3085,98 +3064,6 @@
       ]
     },
     {
-      "external_offer_id": "BJHjOSx",
-      "official_url": "https://offers.greatclips.com/BJHjOSx",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/BJHjOSx",
-      "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 at Great Clips Promenade at Downey at 12214 Lakewood Blvd in Downey. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 12.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Promenade at Downey, Downey, CA",
-      "eligible_cities": [
-        "Downey"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Promenade at Downey at 12214 Lakewood Blvd in Downey, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "5763"
-      ]
-    },
-    {
-      "external_offer_id": "KOW3v4F",
-      "official_url": "https://offers.greatclips.com/KOW3v4F",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/KOW3v4F",
-      "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 at Great Clips Tustin Legacy at 15160 Kensington Park Dr in Tustin. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 12.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Tustin Legacy, Tustin, CA",
-      "eligible_cities": [
-        "Tustin"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Tustin Legacy at 15160 Kensington Park Dr in Tustin, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1889"
-      ]
-    },
-    {
-      "external_offer_id": "iIbokbT",
-      "official_url": "https://offers.greatclips.com/iIbokbT",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/iIbokbT",
-      "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 at Great Clips Newland Center at 19670 Beach Blvd in Huntington Beach. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 12.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Newland Center, Huntington Beach, CA",
-      "eligible_cities": [
-        "Huntington Beach"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Newland Center at 19670 Beach Blvd in Huntington Beach, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "4830"
-      ]
-    },
-    {
-      "external_offer_id": "v7zkfRD",
-      "official_url": "https://offers.greatclips.com/v7zkfRD",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/v7zkfRD",
-      "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 at Great Clips Brook-Adams Huntington Beach at 9842 Adams Ave in Huntington Beach. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 12.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Brook-Adams Huntington Beach, Huntington Beach, CA",
-      "eligible_cities": [
-        "Huntington Beach"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Brook-Adams Huntington Beach at 9842 Adams Ave in Huntington Beach, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "8147"
-      ]
-    },
-    {
       "external_offer_id": "xFdER5E",
       "official_url": "https://offers.greatclips.com/xFdER5E",
       "source": "meta_ads",
@@ -3220,29 +3107,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "1840"
-      ]
-    },
-    {
-      "external_offer_id": "08QXhuP",
-      "official_url": "https://offers.greatclips.com/08QXhuP",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/08QXhuP",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Hillsboro Fred Meyer at 6577 SE Tualatin Valley Hwy in Hillsboro. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Hillsboro Fred Meyer, Hillsboro, OR",
-      "eligible_cities": [
-        "Hillsboro"
-      ],
-      "eligible_states": [
-        "OR"
-      ],
-      "terms": "Valid at Great Clips Hillsboro Fred Meyer at 6577 SE Tualatin Valley Hwy in Hillsboro, OR. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1834"
       ]
     },
     {
@@ -3338,29 +3202,6 @@
       ]
     },
     {
-      "external_offer_id": "5fQRNqJ",
-      "official_url": "https://offers.greatclips.com/5fQRNqJ",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/5fQRNqJ",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Hillsboro Promenade at 7462 E Main Street in Hillsboro. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Hillsboro Promenade, Hillsboro, OR",
-      "eligible_cities": [
-        "Hillsboro"
-      ],
-      "eligible_states": [
-        "OR"
-      ],
-      "terms": "Valid at Great Clips Hillsboro Promenade at 7462 E Main Street in Hillsboro, OR. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1838"
-      ]
-    },
-    {
       "external_offer_id": "9K6OcpR",
       "official_url": "https://offers.greatclips.com/9K6OcpR",
       "source": "meta_ads",
@@ -3449,41 +3290,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "9248"
-      ]
-    },
-    {
-      "external_offer_id": "CnsxyYM",
-      "official_url": "https://offers.greatclips.com/CnsxyYM",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/CnsxyYM",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Clayton Station at 5435-G Clayton Rd in Clayton. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "terms": "Valid at Great Clips Clayton Station at 5435-G Clayton Rd in Clayton, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "low"
-    },
-    {
-      "external_offer_id": "E80CEph",
-      "official_url": "https://offers.greatclips.com/E80CEph",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/E80CEph",
-      "title": "$19.99 Haircut",
-      "description": "Get a great haircut for $19.99 at Great Clips Montgomery Village at 750 Farmers Ln in Santa Rosa. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 19.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Montgomery Village, Santa Rosa, CA",
-      "eligible_cities": [
-        "Santa Rosa"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Montgomery Village at 750 Farmers Ln in Santa Rosa, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8482/50707-002-1200x600-19.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "5245"
       ]
     },
     {
@@ -3951,29 +3757,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "3876"
-      ]
-    },
-    {
-      "external_offer_id": "WZhnGh9",
-      "official_url": "https://offers.greatclips.com/WZhnGh9",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/WZhnGh9",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Sunset Esplanade at 2471 SE Tualatin Valley Hwy in Hillsboro. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Sunset Esplanade, Hillsboro, OR",
-      "eligible_cities": [
-        "Hillsboro"
-      ],
-      "eligible_states": [
-        "OR"
-      ],
-      "terms": "Valid at Great Clips Sunset Esplanade at 2471 SE Tualatin Valley Hwy in Hillsboro, OR. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "1873"
       ]
     },
     {
@@ -4458,29 +4241,6 @@
       ]
     },
     {
-      "external_offer_id": "nNEiQbu",
-      "official_url": "https://offers.greatclips.com/nNEiQbu",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/nNEiQbu",
-      "title": "$19.99 Haircut",
-      "description": "Get a great haircut for $19.99 at Great Clips Annadel Shopping Center at 2700 Yulupa Ave in Santa Rosa. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 19.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Annadel Shopping Center, Santa Rosa, CA",
-      "eligible_cities": [
-        "Santa Rosa"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Annadel Shopping Center at 2700 Yulupa Ave in Santa Rosa, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8482/50707-002-1200x600-19.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "8756"
-      ]
-    },
-    {
       "external_offer_id": "nw1At7i",
       "official_url": "https://offers.greatclips.com/nw1At7i",
       "source": "meta_ads",
@@ -4848,18 +4608,6 @@
       ]
     },
     {
-      "external_offer_id": "to53UxP",
-      "official_url": "https://offers.greatclips.com/to53UxP",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/to53UxP",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips Empire Shopping Center at 5887-K Lone Tree Way in Antioch. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "terms": "Valid at Great Clips Empire Shopping Center at 5887-K Lone Tree Way in Antioch, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "low"
-    },
-    {
       "external_offer_id": "ucMgmGi",
       "official_url": "https://offers.greatclips.com/ucMgmGi",
       "source": "meta_ads",
@@ -4971,29 +4719,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "7967"
-      ]
-    },
-    {
-      "external_offer_id": "x8p68wM",
-      "official_url": "https://offers.greatclips.com/x8p68wM",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/x8p68wM",
-      "title": "$14.99 Haircut",
-      "description": "Get a great haircut for $14.99 at Great Clips The Courtyard at 2186 Contra Costa Blvd in Pleasant Hill. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 14.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips The Courtyard, Pleasant Hill, CA",
-      "eligible_cities": [
-        "Pleasant Hill"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips The Courtyard at 2186 Contra Costa Blvd in Pleasant Hill, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Dec 26, 2026. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8470/50707-002-1200x600-14.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "5236"
       ]
     },
     {
