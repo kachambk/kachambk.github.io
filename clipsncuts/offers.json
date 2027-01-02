@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2027-01-01T22:14:18.359Z",
+  "scraped_at": "2027-01-02T11:26:26.026Z",
   "search_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
   "offers": [
     {
@@ -409,29 +409,6 @@
       ]
     },
     {
-      "external_offer_id": "fE7HVJo",
-      "official_url": "https://offers.greatclips.com/fE7HVJo",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$6.99 Haircut",
-      "description": "Get a great haircut for $6.99 at Great Clips Stoney Creek Village at 6307 Burlington Rd in Whitsett. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 6.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Stoney Creek Village, Whitsett, NC",
-      "eligible_cities": [
-        "Whitsett"
-      ],
-      "eligible_states": [
-        "NC"
-      ],
-      "terms": "Valid at Great Clips Stoney Creek Village at 6307 Burlington Rd in Whitsett, NC. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 1, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8455/50707-002-1200x600-6.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "4285"
-      ]
-    },
-    {
       "external_offer_id": "hEUlIqc",
       "official_url": "https://offers.greatclips.com/hEUlIqc",
       "source": "meta_ads",
@@ -497,28 +474,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "4266"
-      ]
-    },
-    {
-      "external_offer_id": "n8rpUNm",
-      "official_url": "https://offers.greatclips.com/n8rpUNm",
-      "source": "meta_ads",
-      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
-      "title": "$5.00 Off Haircut",
-      "description": "Get a great haircut for $5.00 off at Great Clips Wyoming Mall at 2270 Wyoming Boulevard NE in Albuquerque. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Wyoming Mall, Albuquerque, NM",
-      "eligible_cities": [
-        "Albuquerque"
-      ],
-      "eligible_states": [
-        "NM"
-      ],
-      "terms": "Valid at Great Clips Wyoming Mall at 2270 Wyoming Boulevard NE in Albuquerque, NM. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 9, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8432/50707-002-1200x600-US-Sparkfly-5off.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "3088"
       ]
     },
     {
@@ -608,6 +563,28 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "2087"
+      ]
+    },
+    {
+      "external_offer_id": "vsCDpTp",
+      "official_url": "https://offers.greatclips.com/vsCDpTp",
+      "source": "meta_ads",
+      "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=offers.greatclips.com&search_type=keyword_unordered&media_type=all",
+      "title": "$5.00 Off Haircut",
+      "description": "Get a great haircut for $5.00 off at Great Clips Shoppes at Citrus Creek at 42676 Hwy 27 in Davenport. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Shoppes at Citrus Creek, Davenport, FL",
+      "eligible_cities": [
+        "Davenport"
+      ],
+      "eligible_states": [
+        "FL"
+      ],
+      "terms": "Valid at Great Clips Shoppes at Citrus Creek at 42676 Hwy 27 in Davenport, FL. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 22, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8432/50707-002-1200x600-US-Sparkfly-5off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "4221"
       ]
     },
     {
@@ -2169,52 +2146,6 @@
       ]
     },
     {
-      "external_offer_id": "RAkss4s",
-      "official_url": "https://offers.greatclips.com/RAkss4s",
-      "source": "meta_ads",
-      "source_url": "https://coupons-2save.com/greatclips/$15-99",
-      "title": "$15.99 Haircut",
-      "description": "Get a great haircut for $15.99 at Great Clips Sunnyvale Safeway at 138 E El Camino Real in Sunnyvale. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 15.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Sunnyvale Safeway, Sunnyvale, CA",
-      "eligible_cities": [
-        "Sunnyvale"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Sunnyvale Safeway at 138 E El Camino Real in Sunnyvale, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 1, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "8976"
-      ]
-    },
-    {
-      "external_offer_id": "d0hRVPP",
-      "official_url": "https://offers.greatclips.com/d0hRVPP",
-      "source": "meta_ads",
-      "source_url": "https://coupons-2save.com/greatclips/$15-99",
-      "title": "$15.99 Haircut",
-      "description": "Get a great haircut for $15.99 at Great Clips Lawrence & Monroe at 3555 Monroe St in Santa Clara. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 15.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Lawrence & Monroe, Santa Clara, CA",
-      "eligible_cities": [
-        "Santa Clara"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Lawrence & Monroe at 3555 Monroe St in Santa Clara, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 1, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8472/50707-002-1200x600-15.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "0793"
-      ]
-    },
-    {
       "external_offer_id": "wtf21Tj",
       "official_url": "https://offers.greatclips.com/wtf21Tj",
       "source": "meta_ads",
@@ -2350,6 +2281,28 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "6401"
+      ]
+    },
+    {
+      "external_offer_id": "n8rpUNm",
+      "official_url": "https://offers.greatclips.com/n8rpUNm",
+      "source": "meta_ads",
+      "source_url": "https://offers.greatclips.com/n8rpUNm",
+      "title": "$5.00 Off Haircut",
+      "description": "Get a great haircut for $5.00 off at Great Clips Wyoming Mall at 2270 Wyoming Boulevard NE in Albuquerque. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
+      "geographic_type": "salon",
+      "geographic_description": "Great Clips Wyoming Mall, Albuquerque, NM",
+      "eligible_cities": [
+        "Albuquerque"
+      ],
+      "eligible_states": [
+        "NM"
+      ],
+      "terms": "Valid at Great Clips Wyoming Mall at 2270 Wyoming Boulevard NE in Albuquerque, NM. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 9, 2027. All Great Clips® salons are independently owned and operated.",
+      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8432/50707-002-1200x600-US-Sparkfly-5off.jpg",
+      "discovery_confidence": "high",
+      "eligible_salon_ids": [
+        "3088"
       ]
     },
     {
@@ -2856,74 +2809,6 @@
       "discovery_confidence": "high",
       "eligible_salon_ids": [
         "8791"
-      ]
-    },
-    {
-      "external_offer_id": "56RQNiD",
-      "official_url": "https://offers.greatclips.com/56RQNiD",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/56RQNiD",
-      "title": "$5.00 Off Haircut",
-      "description": "Get a great haircut for $5.00 off at Great Clips Albertsons-Star at 200 N Highbrook Way in Star. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Albertsons-Star, Star, ID",
-      "eligible_cities": [
-        "Star"
-      ],
-      "eligible_states": [
-        "ID"
-      ],
-      "terms": "Valid at Great Clips Albertsons-Star at 200 N Highbrook Way in Star, ID. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 1, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8432/50707-002-1200x600-US-Sparkfly-5off.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "4096"
-      ]
-    },
-    {
-      "external_offer_id": "Z8LnNme",
-      "official_url": "https://offers.greatclips.com/Z8LnNme",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/Z8LnNme",
-      "title": "$12.99 Haircut",
-      "description": "Get a great haircut for $12.99 at Great Clips El Cerrito Plaza at 4030 El Cerrito Plaza in El Cerrito. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 12.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips El Cerrito Plaza, El Cerrito, CA",
-      "eligible_cities": [
-        "El Cerrito"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips El Cerrito Plaza at 4030 El Cerrito Plaza in El Cerrito, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 1, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8466/50707-002-1200x600-12.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "4545"
-      ]
-    },
-    {
-      "external_offer_id": "ucG3py4",
-      "official_url": "https://offers.greatclips.com/ucG3py4",
-      "source": "meta_ads",
-      "source_url": "https://offers.greatclips.com/ucG3py4",
-      "title": "$19.99 Haircut",
-      "description": "Get a great haircut for $19.99 at Great Clips Novato Fair S.C. at 922 Diablo Ave in Novato. To redeem the offer now, click “Redeem Now” and present this offer on your phone at the time of payment. To redeem the offer later, just enter your email and click “Save for Later”.",
-      "price": 19.99,
-      "geographic_type": "salon",
-      "geographic_description": "Great Clips Novato Fair S.C., Novato, CA",
-      "eligible_cities": [
-        "Novato"
-      ],
-      "eligible_states": [
-        "CA"
-      ],
-      "terms": "Valid at Great Clips Novato Fair S.C. at 922 Diablo Ave in Novato, CA. Not valid with any other offer. Limit one coupon per customer. No copies. Taxes may apply. Expires Jan 1, 2027. All Great Clips® salons are independently owned and operated.",
-      "image_url": "https://5cfac31ce2fbf02462a3-5c2a4595f00d000c62f38115ac0c4e4e.ssl.cf1.rackcdn.com/uploads_production/promotion_images/file/8483/50707-002-1200x600-19.99.jpg",
-      "discovery_confidence": "high",
-      "eligible_salon_ids": [
-        "4200"
       ]
     },
     {
